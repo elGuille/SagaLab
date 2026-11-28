@@ -100,7 +100,7 @@ h2{font-size:clamp(38px,5.4vw,58px);line-height:1.06;font-weight:700;text-align:
 .plan.best{box-shadow:8px 8px 0 var(--v)}
 .plan h3{font-size:22px;font-weight:600}
 .price{margin:6px 0 16px;font-size:46px;font-weight:700;line-height:1.1}
-.price small{font-family:var(--body);font-size:16px;font-weight:500;color:var(--ink2)}
+.price small{white-space:nowrap;font-family:var(--body);font-size:16px;font-weight:500;color:var(--ink2)}
 .plan ul{margin:0;padding-left:20px;color:var(--ink2)}
 .plan li+li{margin-top:6px}
 .pnote{max-width:60ch;margin:32px auto 0;text-align:center;font-size:16px;color:var(--ink2)}
@@ -114,13 +114,16 @@ details p{margin:10px 0 0;color:var(--ink2)}
 .foot{margin-top:104px;padding:32px 0 44px;font-size:15px;color:var(--ink2)}
 .foot .wide{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px}
 .foot nav{display:flex;flex-wrap:wrap;gap:20px}
+@media(max-width:900px){
+.steps,.plans{grid-template-columns:minmax(0,1fr)}
+.plans{max-width:520px;margin-left:auto;margin-right:auto}
+}
 @media(max-width:760px){
 .top,.col,.wide{padding-left:16px;padding-right:16px}
 .top nav{gap:16px}
 .hero{padding-top:40px}
 .how{padding:64px 0 72px}
 .sec{padding-top:80px}
-.steps,.plans{grid-template-columns:minmax(0,1fr)}
 .steps{gap:36px}
 .plan.best{box-shadow:6px 6px 0 var(--v)}
 .foot{margin-top:80px}
