@@ -170,6 +170,7 @@ def page(t):
 <html lang="{t['lang']}">
 <head>
 <meta charset="UTF-8">
+<meta name="darkreader-lock">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{e(t['title'])}</title>
 <meta name="description" content="{e(t['desc'])}">
