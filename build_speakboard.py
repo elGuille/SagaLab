@@ -19,7 +19,7 @@ UNDERLINE = '<svg class="ul" viewBox="0 0 330 40" aria-hidden="true"><path d="M8
 
 # Dibujos con el trazo de las capturas v3: contorno violeta grueso, cuerpo crema, mofletes rosas, chispas amarillas.
 FACE = '<circle cx="{lx}" cy="{y}" r="18" fill="#7113FB"/><circle cx="{rx}" cy="{y}" r="18" fill="#7113FB"/><circle cx="{lh}" cy="{yh}" r="6" fill="#fff"/><circle cx="{rh}" cy="{yh}" r="6" fill="#fff"/>'
-MASCOT = '''<svg class="peek" viewBox="0 0 480 560" aria-hidden="true" focusable="false">
+MASCOT = '''<svg class="mascot" viewBox="0 0 480 560" aria-hidden="true" focusable="false">
 <g stroke="#F6C343" stroke-width="22" stroke-linecap="round"><path d="M62 122 22 110M90 84 64 50M134 66 130 26"/></g>
 <g fill="none" stroke="#7113FB" stroke-width="22" stroke-linecap="round"><path d="M354 170a44 44 0 0 1 0 66M378 138a84 84 0 0 1 0 130M400 106a124 124 0 0 1 0 194"/></g>
 <path d="M70 286v36a140 140 0 0 0 280 0v-36" fill="none" stroke="#7113FB" stroke-width="66" stroke-linecap="round"/>
@@ -66,7 +66,7 @@ h1,h2,h3{margin:0;text-wrap:balance}
 .top nav{display:flex;gap:24px;font-size:17px;font-weight:500}
 .top nav a,.foot a{text-decoration:none}
 .top nav a:hover,.foot a:hover{color:var(--v)}
-.hero{overflow:hidden;text-align:center;padding-top:64px}
+.hero{text-align:center;padding:64px 0 88px}
 .hero .col{max-width:1100px}
 .kicker{margin:0 0 16px;font-size:17px;color:var(--ink2)}
 h1{font-size:clamp(54px,8.6vw,112px);line-height:1.02;font-weight:700;letter-spacing:-.01em}
@@ -82,7 +82,7 @@ h1{font-size:clamp(54px,8.6vw,112px);line-height:1.02;font-weight:700;letter-spa
 .btn.ios span{display:flex;flex-direction:column;align-items:flex-start;line-height:1.05;font-size:22px}
 .btn.ios small{font-size:12px;font-weight:500}
 .note{margin:14px 0 0;font-size:15px;color:var(--ink2)}
-.peek{display:block;width:min(300px,64vw);height:auto;margin:56px auto calc(min(300px,64vw) * -.48)}
+.mascot{display:block;width:min(240px,56vw);height:auto;margin:48px auto 0;filter:drop-shadow(0 14px 18px rgba(27,21,48,.16))}
 .how{background:var(--ink);color:var(--paper);padding:88px 0 96px;text-align:center}
 .sec{padding:104px 0 0}
 h2{font-size:clamp(38px,5.4vw,58px);line-height:1.06;font-weight:700;text-align:center}
@@ -121,7 +121,7 @@ details p{margin:10px 0 0;color:var(--ink2)}
 @media(max-width:760px){
 .top,.col,.wide{padding-left:16px;padding-right:16px}
 .top nav{gap:16px}
-.hero{padding-top:40px}
+.hero{padding:40px 0 64px}
 .how{padding:64px 0 72px}
 .sec{padding-top:80px}
 .steps{gap:36px}
