@@ -12,31 +12,26 @@ Uso: python3 build_speakboard.py
 import html as H
 
 SITE = "https://aisagalab.com"
-APPLE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09l.01-.01zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg>'
 DMG = "/speakboard/downloads/Speakboard-1.0.0-7.dmg"  # subir con cada release (build) y borrar el anterior
-DOWN = '<svg viewBox="0 0 20 22" aria-hidden="true"><path d="M10 2v13M4 10l6 6 6-6M3 20h14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+LAPTOP = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5A1.5 1.5 0 0 1 6.5 5h11A1.5 1.5 0 0 1 19 6.5V15H5zM2.5 18.5h19" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+PHONE = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="3" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M10.5 18.2h3" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>'
 UNDERLINE = '<svg class="ul" viewBox="0 0 330 40" aria-hidden="true"><path d="M8 26C80 10 170 8 230 18S306 30 322 12" fill="none" stroke="#F6C343" stroke-width="13" stroke-linecap="round"/></svg>'
 
 # Dibujos con el trazo de las capturas v3: contorno violeta grueso, cuerpo crema, mofletes rosas, chispas amarillas.
 FACE = '<circle cx="{lx}" cy="{y}" r="18" fill="#7113FB"/><circle cx="{rx}" cy="{y}" r="18" fill="#7113FB"/><circle cx="{lh}" cy="{yh}" r="6" fill="#fff"/><circle cx="{rh}" cy="{yh}" r="6" fill="#fff"/>'
 MASCOT = '''<svg class="mascot" viewBox="0 0 480 560" aria-hidden="true" focusable="false">
-<g stroke="#F6C343" stroke-width="22" stroke-linecap="round"><path d="M62 122 22 110M90 84 64 50M134 66 130 26"/></g>
-<g fill="none" stroke="#7113FB" stroke-width="22" stroke-linecap="round"><path d="M354 170a44 44 0 0 1 0 66M378 138a84 84 0 0 1 0 130M400 106a124 124 0 0 1 0 194"/></g>
-<path d="M70 286v36a140 140 0 0 0 280 0v-36" fill="none" stroke="#7113FB" stroke-width="66" stroke-linecap="round"/>
-<path d="M70 286v36a140 140 0 0 0 280 0v-36" fill="none" stroke="#FFF8EC" stroke-width="22" stroke-linecap="round"/>
-<rect x="186" y="452" width="48" height="66" fill="#FFF8EC" stroke="#7113FB" stroke-width="20"/>
-<rect x="116" y="500" width="188" height="46" rx="23" fill="#FFF8EC" stroke="#7113FB" stroke-width="20"/>
-<rect x="112" y="34" width="196" height="330" rx="98" fill="#FFF8EC" stroke="#7113FB" stroke-width="26"/>
-<path d="M150 104v92" stroke="#fff" stroke-width="18" stroke-linecap="round" opacity=".95"/>
-<path d="M280 120v180" stroke="#E9DCF8" stroke-width="16" stroke-linecap="round" opacity=".9"/>
-''' + FACE.format(lx=178, rx=244, y=190, lh=184, rh=250, yh=183) + '''
-<ellipse cx="152" cy="236" rx="22" ry="12" fill="#FF8FB8" opacity=".6"/><ellipse cx="270" cy="236" rx="22" ry="12" fill="#FF8FB8" opacity=".6"/>
-<path d="M188 232q23 40 46 0-23 10-46 0z" fill="#7113FB" stroke="#7113FB" stroke-width="6" stroke-linejoin="round"/>
+<g stroke="#F6C343" stroke-width="18" stroke-linecap="round"><path d="M98 128 62 118M116 88 92 60M148 46 142 14"/></g>
+<g fill="none" stroke="#7113FB" stroke-width="18" stroke-linecap="round"><path d="M378 152a40 40 0 0 1 0 62M402 124a78 78 0 0 1 0 118M426 96a116 116 0 0 1 0 174"/></g>
+<path d="M98 292v28a142 142 0 0 0 284 0v-28M240 462v48M170 516h140" fill="none" stroke="#7113FB" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="140" y="36" width="200" height="330" rx="100" fill="#FFF8EC" stroke="#7113FB" stroke-width="26"/>
+<path d="M178 110v80" stroke="#fff" stroke-width="16" stroke-linecap="round"/>
+''' + FACE.format(lx=208, rx=272, y=198, lh=214, rh=278, yh=191) + '''
+<ellipse cx="182" cy="244" rx="20" ry="11" fill="#FF8FB8" opacity=".55"/><ellipse cx="298" cy="244" rx="20" ry="11" fill="#FF8FB8" opacity=".55"/>
+<path d="M213 236q27 44 54 0z" fill="#7113FB" stroke="#7113FB" stroke-width="6" stroke-linejoin="round"/>
 </svg>'''
 LOCK = '''<svg class="lock" viewBox="0 0 360 392" aria-hidden="true" focusable="false">
 <g stroke="#F6C343" stroke-width="20" stroke-linecap="round"><path d="M278 92 300 66M298 122 336 110M258 62 256 24"/></g>
-<path d="M112 196v-66a68 68 0 0 1 136 0v66" fill="none" stroke="#7113FB" stroke-width="54" stroke-linecap="round"/>
-<path d="M112 196v-66a68 68 0 0 1 136 0v66" fill="none" stroke="#FFF8EC" stroke-width="18" stroke-linecap="round"/>
+<path d="M112 196v-66a68 68 0 0 1 136 0v66" fill="none" stroke="#7113FB" stroke-width="30" stroke-linecap="round"/>
 <rect x="58" y="168" width="244" height="200" rx="62" fill="#FFF8EC" stroke="#7113FB" stroke-width="26"/>
 <path d="M98 214v62" stroke="#fff" stroke-width="16" stroke-linecap="round" opacity=".95"/>
 <path d="M266 226v100" stroke="#E9DCF8" stroke-width="14" stroke-linecap="round" opacity=".9"/>
@@ -46,7 +41,7 @@ LOCK = '''<svg class="lock" viewBox="0 0 360 392" aria-hidden="true" focusable="
 </svg>'''
 
 CSS = """
-:root{--ink:#1B1530;--ink2:#625C6C;--v:#7113FB;--v2:#5B0BD6;--cream:#F2EDE4;--paper:#FFFDF8;--y:#F6C343;--on-ink2:#CFC8E0;
+:root{--ink:#1B1530;--ink2:#625C6C;--v:#7113FB;--v2:#5B0BD6;--cream:#F2EDE4;--paper:#FFFDF8;--y:#F6C343;--on-ink2:#CFC8E0;--ink-h:#352C55;
 --display:"Fredoka",ui-rounded,"Arial Rounded MT Bold",system-ui,sans-serif;
 --body:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color-scheme:light}
 *{box-sizing:border-box}
@@ -73,16 +68,14 @@ h1{font-size:clamp(54px,8.6vw,112px);line-height:1.02;font-weight:700;letter-spa
 .em{position:relative;z-index:0;white-space:nowrap;color:var(--v)}
 .ul{position:absolute;z-index:-1;left:-3%;top:74%;width:106%;height:auto}
 .lead{max-width:40ch;margin:28px auto 0;font-size:clamp(19px,2vw,21px);color:var(--ink2)}
-.btns{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:32px}
-.btn{display:inline-flex;align-items:center;gap:10px;min-height:58px;padding:0 28px;border-radius:999px;background:var(--v);color:#fff;font-size:19px;font-weight:600;text-decoration:none;transition:transform .15s,background-color .15s}
+.btns{display:grid;grid-template-columns:repeat(2,minmax(0,280px));justify-content:center;gap:14px;margin-top:32px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:58px;padding:0 20px;border-radius:999px;background:var(--v);color:#fff;font-size:19px;font-weight:600;text-decoration:none;transition:transform .15s,background-color .15s}
 .btn:hover{background:var(--v2);transform:translateY(-2px)}
-.btn svg{width:20px;height:22px;flex:none}
-.btn.ios{background:var(--ink);border-radius:16px;padding:0 24px 0 20px}
-.btn.ios svg{width:26px;height:26px;margin-top:-4px}
-.btn.ios span{display:flex;flex-direction:column;align-items:flex-start;line-height:1.05;font-size:22px}
-.btn.ios small{font-size:12px;font-weight:500}
+.btn svg{width:24px;height:24px;flex:none}
+.btn.ios{background:var(--ink)}
+.btn.ios:hover{background:var(--ink-h)}
 .note{margin:14px 0 0;font-size:15px;color:var(--ink2)}
-.mascot{display:block;width:min(240px,56vw);height:auto;margin:48px auto 0;filter:drop-shadow(0 14px 18px rgba(27,21,48,.16))}
+.mascot{display:block;width:min(240px,56vw);height:auto;margin:48px auto 0}
 .how{background:var(--ink);color:var(--paper);padding:88px 0 96px;text-align:center}
 .sec{padding:104px 0 0}
 h2{font-size:clamp(38px,5.4vw,58px);line-height:1.06;font-weight:700;text-align:center}
@@ -92,7 +85,7 @@ h2{font-size:clamp(38px,5.4vw,58px);line-height:1.06;font-weight:700;text-align:
 .steps h3{margin-top:14px;font-size:24px;line-height:1.2;font-weight:600}
 .steps p{margin:10px auto 0;max-width:34ch;color:var(--on-ink2)}
 .priv{text-align:center}
-.lock{display:block;width:190px;height:auto;margin:0 auto 32px;filter:drop-shadow(0 14px 18px rgba(27,21,48,.16))}
+.lock{display:block;width:190px;height:auto;margin:0 auto 32px}
 .priv p{max-width:46ch;margin:18px auto 0;font-size:19px;color:var(--ink2)}
 .priv a{color:var(--v);font-weight:600}
 .plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:56px}
@@ -118,6 +111,7 @@ details p{margin:10px 0 0;color:var(--ink2)}
 .steps,.plans{grid-template-columns:minmax(0,1fr)}
 .plans{max-width:520px;margin-left:auto;margin-right:auto}
 }
+@media(max-width:620px){.btns{grid-template-columns:minmax(0,320px)}}
 @media(max-width:760px){
 .top,.col,.wide{padding-left:16px;padding-right:16px}
 .top nav{gap:16px}
@@ -137,7 +131,7 @@ T = {
   desc="Dictation for iPhone and Mac. Speech recognition runs on your device, your voice is never uploaded, and Pro costs less than the alternatives.",
   plat="Dictation · iPhone and Mac", h1="Speak. It types.",
   lead="Voice dictation for iPhone and Mac that runs on your device. Your voice is never uploaded.",
-  mac="Download for Mac", macn="macOS 14+ · Apple silicon", ios_small="Download on the", ios_aria="Download Speakboard on the App Store",
+  mac="Download for Mac", macn="macOS 14+ · Apple silicon", ios="Get it on iPhone",
   how="How it works", steps=[("Press the key or the microphone", "On iPhone, switch to the Speakboard keyboard and tap the microphone. On Mac, hold the dictation key (Fn by default) and release it when you finish."), ("Speak normally", "Speech is recognized on your device."), ("Text appears where you type", "Messages, mail, notes or a browser: it is inserted where your cursor is. The Mac app also drops hesitation sounds such as um and uh.")],
   priv="Your voice stays on your device", privp=("Speech recognition runs locally on your iPhone and your Mac. Audio is never sent to a server.", "Nothing is processed in the cloud."), privl="Privacy policy", privu="/privacy.html",
   price="Pricing", free="Free", freeli=["3,000 words a week on Mac, 1,500 on iPhone", "iPhone sessions of up to 5 minutes", "Last 20 dictations in history"], mo="/ month", yr="/ year",
@@ -151,7 +145,7 @@ T = {
   desc="Dictado para iPhone y Mac. El reconocimiento de voz se ejecuta en tu dispositivo, tu voz nunca se sube y Pro cuesta menos que las alternativas.",
   plat="Dictado · iPhone y Mac", h1="Habla. Se escribe.",
   lead="Dictado por voz para iPhone y Mac que funciona en tu dispositivo. Tu voz nunca se sube a ningún servidor.",
-  mac="Descargar para Mac", macn="macOS 14+ · Apple silicon", ios_small="Descargar en la", ios_aria="Descargar Speakboard en la App Store",
+  mac="Descargar para Mac", macn="macOS 14+ · Apple silicon", ios="Instalar en iPhone",
   how="Cómo funciona", steps=[("Pulsa la tecla o el micrófono", "En iPhone, cambia al teclado Speakboard y toca el micrófono. En Mac, mantén pulsada la tecla de dictado (Fn por defecto) y suéltala al terminar."), ("Habla con normalidad", "La voz se reconoce en tu dispositivo."), ("El texto aparece donde escribes", "Mensajes, correo, notas o el navegador: se inserta donde está el cursor. La app de Mac también quita muletillas como eh y um.")],
   priv="Tu voz no sale de tu dispositivo", privp=("El reconocimiento de voz se ejecuta en local, en tu iPhone y en tu Mac. El audio no se envía a ningún servidor.", "No se procesa nada en la nube."), privl="Política de privacidad", privu="/privacy.html",
   price="Precios", free="Gratis", freeli=["3.000 palabras a la semana en Mac, 1.500 en iPhone", "Sesiones de hasta 5 minutos en iPhone", "Últimos 20 dictados en el historial"], mo="/ mes", yr="/ año",
@@ -171,7 +165,7 @@ def page(t):
     faqs = "".join('<details><summary>%s</summary><p>%s</p></details>' % (e(q), e(a)) for q, a in t["faqs"])
     li = lambda xs: "".join("<li>%s</li>" % e(x) for x in xs)
     en_url, es_url = SITE + "/speakboard/", SITE + "/speakboard/es/"
-    btns = '<div class="btns"><a class="btn mac" href="%s" download>%s%s</a><a class="btn ios" href="https://apps.apple.com/app/id6834709098" aria-label="%s">%s<span><small>%s</small>App Store</span></a></div>' % (DMG, DOWN, e(t["mac"]), e(t["ios_aria"]), APPLE, e(t["ios_small"]))
+    btns = '<div class="btns"><a class="btn mac" href="%s" download>%s%s</a><a class="btn ios" href="https://apps.apple.com/app/id6834709098">%s%s</a></div>' % (DMG, LAPTOP, e(t["mac"]), PHONE, e(t["ios"]))
     return f'''<!DOCTYPE html>
 <html lang="{t['lang']}">
 <head>
