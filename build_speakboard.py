@@ -126,7 +126,7 @@ details p{margin:10px 0 0;color:var(--ink2)}
 """
 
 T = {
- "en": dict(lang="en", path="/speakboard/", other="/speakboard/es/", skip="Skip to content",
+ "en": dict(lang="en", path="/speakboard/", skip="Skip to content",
   title="Speakboard: voice dictation for iPhone and Mac, on your device | Saga Lab",
   desc="Dictation for iPhone and Mac. Speech recognition runs on your device, your voice is never uploaded, and Pro costs less than the alternatives.",
   plat="Dictation · iPhone and Mac", h1="Speak. It types.",
@@ -139,8 +139,8 @@ T = {
   pn="One Pro account works on iPhone and Mac. On iPhone you subscribe in the app. On Mac you subscribe from the app after signing in.",
   faq="Questions",
   faqs=[("Which languages are supported?", "More than 25, including most European languages plus others such as Japanese, Chinese and Korean. The full list is in the language settings of the app."), ("Is one subscription enough for iPhone and Mac?", "Yes. Pro is tied to one account and works on both devices."), ("Can I cancel anytime?", "Yes. Cancel whenever you want and Pro stays active until the end of the paid period."), ("Is my voice uploaded?", "No. Audio is processed on your device and is not sent anywhere.")],
-  foot=("Saga Lab", "Privacy", "Terms", "Support"), termsu="/terms.html", supu="/support.html", home="/index.html", hreflang_other="es"),
- "es": dict(lang="es", path="/speakboard/es/", other="/speakboard/", skip="Saltar al contenido",
+  foot=("Saga Lab", "Privacy", "Terms", "Support"), termsu="/terms.html", supu="/support.html", home="/index.html"),
+ "es": dict(lang="es", path="/speakboard/es/", skip="Saltar al contenido",
   title="Speakboard: dictado por voz para iPhone y Mac, en tu dispositivo | Saga Lab",
   desc="Dictado para iPhone y Mac. El reconocimiento de voz se ejecuta en tu dispositivo, tu voz nunca se sube y Pro cuesta menos que las alternativas.",
   plat="Dictado · iPhone y Mac", h1="Habla. Se escribe.",
@@ -153,7 +153,7 @@ T = {
   pn="Una cuenta Pro funciona en iPhone y Mac. En iPhone te suscribes en la app. En Mac te suscribes desde la app tras iniciar sesión.",
   faq="Preguntas frecuentes",
   faqs=[("¿Qué idiomas admite?", "Más de 25, entre ellos la mayoría de los idiomas europeos y otros como japonés, chino y coreano. La lista completa está en los ajustes de idioma de la app."), ("¿Una suscripción sirve para iPhone y Mac?", "Sí. Pro va ligado a una cuenta y funciona en ambos dispositivos."), ("¿Puedo cancelar cuando quiera?", "Sí. Cancela en cualquier momento y Pro sigue activo hasta el final del periodo pagado."), ("¿Se sube mi voz?", "No. El audio se procesa en tu dispositivo y no se envía a ningún sitio.")],
-  foot=("Saga Lab", "Privacidad", "Términos", "Soporte"), termsu="/terms.html", supu="/support.html", home="/index.html", hreflang_other="en"),
+  foot=("Saga Lab", "Privacidad", "Términos", "Soporte"), termsu="/terms.html", supu="/support.html", home="/index.html"),
 }
 
 
@@ -194,7 +194,7 @@ def page(t):
 <a class="skip" href="#main">{e(t['skip'])}</a>
 <header class="top">
   <a class="brand" href="{t['path']}"><img src="{up}images/apps/speakboard/icon.webp" alt="" width="36" height="36">Speakboard</a>
-  <nav aria-label="Speakboard"><a href="#pricing">{e(t['price'])}</a><a href="{t['other']}" hreflang="{t['hreflang_other']}" lang="{t['hreflang_other']}">{'Español' if t['lang'] == 'en' else 'English'}</a></nav>
+  <nav aria-label="Speakboard"><a href="#pricing">{e(t['price'])}</a></nav>
 </header>
 <main id="main">
   <section class="hero"><div class="col">
