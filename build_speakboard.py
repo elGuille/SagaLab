@@ -302,10 +302,10 @@ VS = {
 <tbody>
 <tr><th scope="row">Pro, paid yearly</th><td>$29.99 a year</td><td>$143.99 a year ($12 a month)</td></tr>
 <tr><th scope="row">Pro, paid monthly</th><td>$5.99</td><td>$15.00</td></tr>
-<tr><th scope="row">Free plan</th><td>1,500 words a week on iPhone, 3,000 on Mac</td><td>2,000 words a week on Mac and Windows. A weekly limit on iPhone and Android, with no number published</td></tr>
+<tr><th scope="row">Free plan</th><td>1,500 words a week on iPhone, 3,000 on Mac</td><td>2,000 words a week at full speed on Mac and Windows, then slower up to 5,000. A weekly limit on iPhone and Android, with no number published</td></tr>
 <tr><th scope="row">Free trial of Pro</th><td>3 days, on the yearly plan</td><td>14 days</td></tr>
 <tr><th scope="row">Where speech becomes text</th><td>On your iPhone or Mac</td><td>In the cloud</td></tr>
-<tr><th scope="row">Account needed to dictate</th><td>No</td><td>Yes, you sign in during setup</td></tr>
+<tr><th scope="row">Account</th><td>Not needed to dictate</td><td>Sign-in is part of setup</td></tr>
 <tr><th scope="row">App Store privacy label: Data Used to Track You</th><td>None</td><td>Identifiers, Usage Data</td></tr>
 <tr><th scope="row">Works on</th><td>iPhone (iOS 17 or later) and Mac (macOS 14 or later)</td><td>Mac, Windows, iPhone (iOS 18.3 or later) and Android</td></tr>
 <tr><th scope="row">Languages</th><td>More than 25</td><td>More than 100</td></tr>
@@ -316,20 +316,18 @@ VS = {
 <ul>
 <li><strong>It costs a fifth as much.</strong> $29.99 a year against $143.99, or $5.99 a month against $15. Even Wispr Flow's student plan, at $72 a year, costs more than twice Speakboard's yearly plan.</li>
 <li><strong>Your voice is recognized on your device.</strong> Speakboard turns speech into text on your iPhone or Mac, and the audio is not sent to any server. Wispr Flow's data page says it plainly: "Transcription always occurs on the cloud." To be fair to them, they keep zero data retention agreements with their AI providers, and you can turn off the use of your data for training.</li>
-<li><strong>No account to start.</strong> Install it, let it download the speech model once, and dictate. You only need an account if you want one Pro subscription on both iPhone and Mac. Wispr Flow asks you to sign in during setup, and its iPhone keyboard hides dictation while you are signed out.</li>
-<li><strong>More free words on Mac.</strong> 3,000 a week, against Wispr Flow's 2,000.</li>
+<li><strong>No account to start.</strong> Install it, let it download the speech model once, and dictate. You only sign in to buy Pro on Mac, or to use one Pro subscription on both devices. Wispr Flow asks you to sign in during setup, and its iPhone keyboard hides dictation while you are signed out.</li>
 <li><strong>Nothing under "Data Used to Track You".</strong> That section of Speakboard's App Store privacy label is empty. Wispr Flow's lists identifiers and usage data.</li>
 </ul>
 
 <h2>Where Wispr Flow is better</h2>
 <ul>
-<li><strong>Windows and Android.</strong> Speakboard only exists for iPhone and Mac.</li>
+<li><strong>Windows, Android and older Macs.</strong> Speakboard only exists for iPhone and for Macs with macOS 14 or later. Wispr Flow also runs on Windows, Android and macOS 12.</li>
 <li><strong>AI editing.</strong> Wispr Flow cleans up filler words, formats your text and offers writing styles, a personal dictionary and snippets. Speakboard writes down what you say. On Mac it also drops um and uh, and that is all.</li>
 <li><strong>More languages.</strong> Over 100, against Speakboard's 25 or so.</li>
 <li><strong>A longer trial.</strong> 14 days free, against our 3.</li>
 <li><strong>The iPhone keyboard stays put.</strong> Wispr Flow's help page says its keyboard records on its own. Speakboard opens its app for the first dictation of each session to switch the microphone on. You go back to what you were doing, and the rest of that session's dictations happen right in the keyboard.</li>
 <li><strong>Teams and compliance.</strong> Team plans, SSO and audit logs on Enterprise, and Wispr Flow says it is SOC 2 Type 2 compliant and supports HIPAA. Speakboard has none of that.</li>
-<li><strong>Older Macs and a longer track record.</strong> Wispr Flow runs on macOS 12 and has more than 20,000 ratings on the US App Store. Speakboard needs macOS 14 and came out on November 30, 2026.</li>
 </ul>
 
 <h2>Switching from Wispr Flow</h2>
@@ -341,9 +339,9 @@ VS = {
 </ol>
 """,
   faq_h="Questions",
-  faqs=[("How much does Wispr Flow cost?", "Wispr Flow Pro costs $15 a month, or $144 a year if you pay yearly ($143.99 in the US App Store). The free plan includes 2,000 words a week on Mac and Windows. Team plans start at $18 per person per month, paid yearly."),
+  faqs=[("How much does Wispr Flow cost?", "Wispr Flow Pro costs $15 a month, or $144 a year if you pay yearly ($143.99 in the US App Store). The free plan gives 2,000 words a week at full speed on Mac and Windows, then slows down up to 5,000. Team plans start at $18 per person per month, paid yearly."),
         ("Is there a cheaper alternative to Wispr Flow?", "Yes. Speakboard costs $29.99 a year or $5.99 a month and works on iPhone and Mac, with a free plan of 1,500 words a week on iPhone and 3,000 on Mac. It does not rewrite your text with AI, and it has no Windows or Android app."),
-        ("Does Wispr Flow work offline?", "No. Its help pages say an internet connection is required and that dictation is transcribed in the cloud. Speakboard recognizes speech on your iPhone or Mac instead."),
+        ("Does Wispr Flow work offline?", "No. Its help pages say an internet connection is required and that dictation is transcribed in the cloud."),
         ("Is Wispr Flow safe to use?", "Wispr Flow uploads your voice to transcribe it in the cloud. It says it is SOC 2 Type 2 compliant, keeps zero data retention agreements with its AI providers and lets you opt out of model training. If you would rather your voice stayed on your device, Speakboard never uploads the audio."),
         ("Does Speakboard work on Windows or Android?", "No. Speakboard is for iPhone and Mac only. If you need Windows or Android, Wispr Flow covers them."),
         ("Can one Speakboard subscription cover iPhone and Mac?", "Yes. Pro is tied to your Speakboard account, so it works on both once you sign in on each.")],
@@ -372,10 +370,10 @@ VS = {
 <tbody>
 <tr><th scope="row">Pro, pago anual</th><td>34,99 € al año</td><td>143,99 € al año</td></tr>
 <tr><th scope="row">Pro, pago mensual</th><td>6,99 €</td><td>15,00 €</td></tr>
-<tr><th scope="row">Plan gratis</th><td>1.500 palabras a la semana en iPhone y 3.000 en Mac</td><td>2.000 palabras a la semana en Mac y Windows. En iPhone y Android hay un límite semanal, sin cifra publicada</td></tr>
+<tr><th scope="row">Plan gratis</th><td>1.500 palabras a la semana en iPhone y 3.000 en Mac</td><td>2.000 palabras a la semana a velocidad normal en Mac y Windows; después, más lento hasta 5.000. En iPhone y Android hay un límite semanal, sin cifra publicada</td></tr>
 <tr><th scope="row">Prueba gratis de Pro</th><td>3 días, en el plan anual</td><td>14 días</td></tr>
 <tr><th scope="row">Dónde se convierte la voz en texto</th><td>En tu iPhone o tu Mac</td><td>En la nube</td></tr>
-<tr><th scope="row">Cuenta para dictar</th><td>No hace falta</td><td>Sí, inicias sesión al configurarla</td></tr>
+<tr><th scope="row">Cuenta</th><td>No hace falta para dictar</td><td>Iniciar sesión es parte de la configuración</td></tr>
 <tr><th scope="row">Etiqueta de privacidad de la App Store: Datos usados para rastrearte</th><td>Ninguno</td><td>Identificadores, Datos de uso</td></tr>
 <tr><th scope="row">Funciona en</th><td>iPhone (iOS 17 o posterior) y Mac (macOS 14 o posterior)</td><td>Mac, Windows, iPhone (iOS 18.3 o posterior) y Android</td></tr>
 <tr><th scope="row">Idiomas</th><td>Más de 25</td><td>Más de 100</td></tr>
@@ -386,20 +384,18 @@ VS = {
 <ul>
 <li><strong>Cuesta menos de la cuarta parte.</strong> 34,99 € al año frente a 143,99 €, o 6,99 € al mes frente a 15 €. Hasta el plan de estudiante de Wispr Flow, 72 € al año, cuesta más del doble que el anual de Speakboard.</li>
 <li><strong>Tu voz se reconoce en tu dispositivo.</strong> Speakboard convierte la voz en texto en tu iPhone o tu Mac, y el audio no se envía a ningún servidor. La página de datos de Wispr Flow lo dice sin rodeos: «Transcription always occurs on the cloud», la transcripción siempre se hace en la nube. Para ser justos, tienen acuerdos de retención cero con sus proveedores de IA y puedes desactivar el uso de tus datos para entrenar modelos.</li>
-<li><strong>Sin cuenta para empezar.</strong> La instalas, dejas que descargue el modelo de voz una vez y dictas. Solo necesitas cuenta si quieres una suscripción Pro para iPhone y Mac. Wispr Flow te pide iniciar sesión al configurarla, y su teclado del iPhone oculta el dictado mientras no la has iniciado.</li>
-<li><strong>Más palabras gratis en Mac.</strong> 3.000 a la semana, frente a las 2.000 de Wispr Flow.</li>
+<li><strong>Sin cuenta para empezar.</strong> La instalas, dejas que descargue el modelo de voz una vez y dictas. Solo inicias sesión para comprar Pro en Mac o para usar una misma suscripción Pro en los dos dispositivos. Wispr Flow te pide iniciar sesión al configurarla, y su teclado del iPhone oculta el dictado mientras no la has iniciado.</li>
 <li><strong>Nada en «Datos usados para rastrearte».</strong> Esa sección de la etiqueta de privacidad de Speakboard en la App Store está vacía. La de Wispr Flow incluye identificadores y datos de uso.</li>
 </ul>
 
 <h2>En qué es mejor Wispr Flow</h2>
 <ul>
-<li><strong>Windows y Android.</strong> Speakboard solo existe para iPhone y Mac.</li>
+<li><strong>Windows, Android y Macs más antiguos.</strong> Speakboard solo existe para iPhone y para Mac con macOS 14 o posterior. Wispr Flow funciona también en Windows, Android y macOS 12.</li>
 <li><strong>Edición con IA.</strong> Wispr Flow quita muletillas, da formato al texto y tiene estilos de escritura, diccionario personal y fragmentos. Speakboard escribe lo que dices. En Mac, además, quita los «eh» y «um», y nada más.</li>
 <li><strong>Más idiomas.</strong> Más de 100, frente a los 25 y pico de Speakboard.</li>
 <li><strong>Una prueba más larga.</strong> 14 días gratis, frente a nuestros 3.</li>
 <li><strong>El teclado del iPhone no se mueve de tu app.</strong> La ayuda de Wispr Flow dice que su teclado graba por sí solo. Speakboard abre su app en el primer dictado de cada sesión para activar el micrófono. Vuelves a lo que estabas haciendo, y el resto de dictados de esa sesión se hacen en el propio teclado.</li>
 <li><strong>Equipos y normativa.</strong> Planes de equipo, SSO y registros de auditoría en Enterprise, y Wispr Flow dice que cumple SOC 2 Type 2 y admite HIPAA. Speakboard no tiene nada de eso.</li>
-<li><strong>Macs más antiguos y más recorrido.</strong> Wispr Flow funciona desde macOS 12 y tiene más de 20.000 valoraciones en la App Store de EE. UU. Speakboard necesita macOS 14 y salió el 30 de noviembre de 2026.</li>
 </ul>
 
 <h2>Cómo pasarte de Wispr Flow</h2>
@@ -411,11 +407,11 @@ VS = {
 </ol>
 """,
   faq_h="Preguntas frecuentes",
-  faqs=[("¿Cuánto cuesta Wispr Flow?", "Wispr Flow Pro cuesta 15 € al mes o 143,99 € al año en la App Store de España. En su web, 15 $ al mes o 144 $ al año. El plan gratis incluye 2.000 palabras a la semana en Mac y Windows. Los planes de equipo empiezan en 18 $ por persona y mes, pagando al año."),
-        ("¿Wispr Flow es gratis?", "Tiene un plan gratis con límite semanal: 2.000 palabras en Mac y Windows. En iPhone y Android también hay límite, pero no publica la cifra. Para dictar sin límite hay que pagar Pro. Speakboard también tiene plan gratis: 1.500 palabras a la semana en iPhone y 3.000 en Mac."),
+  faqs=[("¿Cuánto cuesta Wispr Flow?", "Wispr Flow Pro cuesta 15 € al mes o 143,99 € al año en la App Store de España. En su web, 15 $ al mes o 144 $ al año. El plan gratis da 2.000 palabras a la semana a velocidad normal en Mac y Windows y luego va más lento hasta 5.000. Los planes de equipo empiezan en 18 $ por persona y mes, pagando al año."),
+        ("¿Wispr Flow es gratis?", "Tiene un plan gratis con límite semanal: en Mac y Windows, 2.000 palabras a velocidad normal y después más lento hasta un máximo de 5.000. En iPhone y Android también hay límite, pero no publica la cifra. Para dictar sin límite hay que pagar Pro. Speakboard también tiene plan gratis: 1.500 palabras a la semana en iPhone y 3.000 en Mac."),
         ("¿Hay una alternativa más barata a Wispr Flow?", "Sí. Speakboard cuesta 34,99 € al año o 6,99 € al mes en la App Store de España y funciona en iPhone y Mac. No reescribe tu texto con IA y no tiene app para Windows ni Android."),
         ("¿Wispr Flow funciona en español?", "Sí. Wispr Flow admite más de 100 idiomas, español incluido. Speakboard también dicta en español, en iPhone y en Mac."),
-        ("¿Wispr Flow funciona sin internet?", "No. Su ayuda dice que necesita conexión a internet y que el dictado se transcribe en la nube. Speakboard, en cambio, reconoce la voz en tu iPhone o tu Mac."),
+        ("¿Wispr Flow funciona sin internet?", "No. Su ayuda dice que necesita conexión a internet y que el dictado se transcribe en la nube."),
         ("¿Wispr Flow es seguro?", "Wispr Flow sube tu voz para transcribirla en la nube. Dice que cumple SOC 2 Type 2, que tiene acuerdos de retención cero con sus proveedores de IA y que puedes desactivar el uso de tus datos para entrenar modelos. Si prefieres que tu voz no salga de tu dispositivo, Speakboard no sube el audio."),
         ("¿Speakboard funciona en Windows o Android?", "No. Speakboard es solo para iPhone y Mac. Si necesitas Windows o Android, Wispr Flow los cubre."),
         ("¿Una suscripción sirve para iPhone y Mac?", "Sí. Pro va ligado a tu cuenta de Speakboard y funciona en los dos cuando inicias sesión en cada uno.")],
