@@ -7,9 +7,16 @@ No carga studio.css: la pagina lleva todo su CSS. Solo los precios van en recuad
 Dos dibujos: la mascota (micro) y el candado. El DMG y appcast.xml (Sparkle) viven en
 speakboard/downloads/ y los sube quien compila la app.
 
+Comparativa con Wispr Flow (1 dic 2026): /speakboard/wispr-flow-alternative/ y
+/speakboard/es/alternativa-a-wispr-flow/. Cada dato lleva su fuente en la propia pagina;
+si cambia un precio de Wispr Flow, se cambia aqui y se pone la fecha nueva en "checked".
+
 Uso: python3 build_speakboard.py
 """
 import html as H
+import json
+
+STORE = "https://apps.apple.com/app/id6834709098?pt=118348020&ct=aisagalab-speakboard"
 
 SITE = "https://aisagalab.com"
 DMG = "/speakboard/downloads/Speakboard-1.0.0-7.dmg"  # subir con cada release (build) y borrar el anterior
@@ -122,6 +129,7 @@ details p{margin:10px 0 0;color:var(--ink2)}
 .plan.best{box-shadow:6px 6px 0 var(--v)}
 .foot{margin-top:80px}
 }
+.pnote .vs{color:var(--v);font-weight:600}
 @media(prefers-reduced-motion:reduce){.btn{transition:none}.btn:hover{transform:none}}
 """
 
@@ -139,6 +147,7 @@ T = {
   pn="One Pro account works on iPhone and Mac. On iPhone you subscribe in the app. On Mac you subscribe from the app after signing in.",
   faq="Questions",
   faqs=[("Which languages are supported?", "More than 25, including most European languages plus others such as Japanese, Chinese and Korean. The full list is in the language settings of the app."), ("Is one subscription enough for iPhone and Mac?", "Yes. Pro is tied to one account and works on both devices."), ("Can I cancel anytime?", "Yes. Cancel whenever you want and Pro stays active until the end of the paid period."), ("Is my voice uploaded?", "No. Audio is processed on your device and is not sent anywhere.")],
+  vs="Speakboard vs Wispr Flow: price and privacy, side by side",
   foot=("Saga Lab", "Privacy", "Terms", "Support"), termsu="/terms.html", supu="/support.html", home="/index.html"),
  "es": dict(lang="es", path="/speakboard/es/", skip="Saltar al contenido",
   title="Speakboard: dictado por voz para iPhone y Mac, en tu dispositivo | Saga Lab",
@@ -153,6 +162,7 @@ T = {
   pn="Una cuenta Pro funciona en iPhone y Mac. En iPhone te suscribes en la app. En Mac te suscribes desde la app tras iniciar sesión.",
   faq="Preguntas frecuentes",
   faqs=[("¿Qué idiomas admite?", "Más de 25, entre ellos la mayoría de los idiomas europeos y otros como japonés, chino y coreano. La lista completa está en los ajustes de idioma de la app."), ("¿Una suscripción sirve para iPhone y Mac?", "Sí. Pro va ligado a una cuenta y funciona en ambos dispositivos."), ("¿Puedo cancelar cuando quiera?", "Sí. Cancela en cualquier momento y Pro sigue activo hasta el final del periodo pagado."), ("¿Se sube mi voz?", "No. El audio se procesa en tu dispositivo y no se envía a ningún sitio.")],
+  vs="Speakboard vs Wispr Flow: precio y privacidad, frente a frente",
   foot=("Saga Lab", "Privacidad", "Términos", "Soporte"), termsu="/terms.html", supu="/support.html", home="/index.html"),
 }
 
@@ -165,7 +175,7 @@ def page(t):
     faqs = "".join('<details><summary>%s</summary><p>%s</p></details>' % (e(q), e(a)) for q, a in t["faqs"])
     li = lambda xs: "".join("<li>%s</li>" % e(x) for x in xs)
     en_url, es_url = SITE + "/speakboard/", SITE + "/speakboard/es/"
-    btns = '<div class="btns"><a class="btn mac" href="%s" download>%s%s</a><a class="btn ios" href="https://apps.apple.com/app/id6834709098">%s%s</a></div>' % (DMG, LAPTOP, e(t["mac"]), PHONE, e(t["ios"]))
+    btns = '<div class="btns"><a class="btn mac" href="%s" download>%s%s</a><a class="btn ios" href="%s">%s%s</a></div>' % (DMG, LAPTOP, e(t["mac"]), STORE, PHONE, e(t["ios"]))
     return f'''<!DOCTYPE html>
 <html lang="{t['lang']}">
 <head>
@@ -211,7 +221,7 @@ def page(t):
     <div class="plan"><h3>{e(t['free'])}</h3><p class="price">$0</p><ul>{li(t['freeli'])}</ul></div>
     <div class="plan"><h3>{e(t['pro'])}</h3><p class="price">$5.99 <small>{e(t['mo'])}</small></p><ul>{li(t['proli'])}</ul></div>
     <div class="plan best"><h3>{e(t['proa'])}</h3><p class="price">$29.99 <small>{e(t['yr'])}</small></p><ul>{li(t['annli'])}</ul></div>
-  </div><p class="pnote">{e(t['pn'])}</p>{btns}</div></section>
+  </div><p class="pnote">{e(t['pn'])}</p>{btns}<p class="pnote"><a class="vs" href="{VS[t['lang']]['path']}">{e(t['vs'])}</a></p></div></section>
   <section class="sec" id="faq"><div class="col"><h2>{e(t['faq'])}</h2><div class="qs">{faqs}</div></div></section>
 </main>
 <footer class="foot">
@@ -225,9 +235,282 @@ def page(t):
 '''
 
 
+# Comparativa con Wispr Flow. Datos comprobados el 1 dic 2026: precios de Wispr Flow en wisprflow.ai/pricing,
+# docs.wisprflow.ai y su ficha del App Store (EE. UU. y Espana); Speakboard en su codigo (iOS ac8d489, Mac 8a63f6c)
+# y en App Store Connect. No se afirma "funciona sin internet": no esta probado en un dispositivo.
+VS_CSS = """
+.art{padding:48px 0 0}
+.art h1{font-size:clamp(40px,6.4vw,74px);line-height:1.06}
+.art .lead{max-width:none;margin:24px 0 0}
+.disc{margin:18px 0 0;font-size:16px;color:var(--ink2)}
+.bars{margin:44px 0 0}
+.bar{margin:0 0 22px}
+.bar p{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 12px;margin:0 0 8px;font-family:var(--display);font-size:20px;font-weight:600}
+.bar i{display:block;height:30px;border:3px solid var(--ink);border-radius:999px;background:#E4DCCD}
+.bar.sb i{background:var(--v)}
+.bars figcaption{font-size:15px;color:var(--ink2)}
+.art h2{margin:88px 0 0;font-size:clamp(30px,4.2vw,42px);text-align:left}
+.art p{margin:16px 0 0}
+.art ul,.art ol{margin:20px 0 0;padding-left:22px}
+.art li+li{margin-top:14px}
+.art a{color:var(--v);font-weight:600}
+.art .btn{color:#fff}
+.srcs h2{font-size:26px}
+.tbl{margin-top:28px;overflow-x:auto;background:var(--paper);border:3px solid var(--ink);border-radius:24px}
+table{width:100%;border-collapse:collapse;font-size:16px;line-height:1.45}
+th,td{padding:13px 16px;text-align:left;vertical-align:top}
+thead th{font-family:var(--display);font-size:19px;font-weight:600;border-bottom:3px solid var(--ink)}
+tbody tr+tr>*{border-top:1px solid #E4DCCD}
+tbody th{width:31%;font-weight:600}
+.art .src{font-size:15px;color:var(--ink2)}
+.src li+li{margin-top:6px}
+.src a{font-weight:500}
+.cta{text-align:center}
+.cta h2{text-align:center}
+.cta .mascot{margin-top:72px}
+@media(max-width:760px){.art{padding-top:32px}table{font-size:15px}th,td{padding:11px 12px}.art h2{margin-top:72px}}
+"""
+
+WISPR_SRC = [
+    ("Wispr Flow pricing", "https://wisprflow.ai/pricing"),
+    ("Wispr Flow: Flow plans and what's included", "https://docs.wisprflow.ai/articles/9559327591-flow-plans-and-what-s-included"),
+    ("Wispr Flow: data controls", "https://wisprflow.ai/data-controls"),
+    ("Wispr Flow: accuracy and known limitations", "https://docs.wisprflow.ai/articles/4048537120-what-to-expect-from-flow-accuracy-and-known-limitations"),
+    ("Wispr Flow: set up the Flow keyboard on iPhone", "https://docs.wisprflow.ai/articles/7453988911-set-up-the-flow-keyboard-on-iphone"),
+    ("Wispr Flow: setup guide", "https://docs.wisprflow.ai/articles/3152211871-setup-guide"),
+    ("Wispr Flow: supported devices and system requirements", "https://docs.wisprflow.ai/articles/1036674442-supported-devices-and-system-requirements"),
+]
+
+VS = {
+ "en": dict(lang="en", path="/speakboard/wispr-flow-alternative/", home="/speakboard/",
+  title="Wispr Flow Alternative for iPhone and Mac: Speakboard vs Wispr Flow (2026)",
+  desc="Speakboard vs Wispr Flow, checked December 1, 2026: $29.99 a year vs $143.99, speech recognized on your device instead of the cloud, and where Wispr Flow still wins.",
+  kicker="Wispr Flow alternative · Updated December 1, 2026",
+  h1=("A Wispr Flow alternative for", "a fifth", "of the price"),
+  lead="Speakboard Pro costs $29.99 a year. Wispr Flow Pro costs $143.99. Both turn your voice into text on iPhone and Mac. Here is what the extra $114 buys you, and where your voice goes in each one.",
+  disc="We make Speakboard, so keep that in mind. We checked every price and fact on this page on December 1, 2026, and linked the sources at the end. Where Wispr Flow is the better choice, we say so.",
+  bars=(("Wispr Flow Pro", "$143.99 a year", 100), ("Speakboard Pro", "$29.99 a year", 20.83)),
+  cap="Yearly Pro plans in the US App Store on December 1, 2026. Paying monthly: $15.00 for Wispr Flow, $5.99 for Speakboard.",
+  body="""
+<h2>Is Speakboard a good Wispr Flow alternative?</h2>
+<p>Yes, if you dictate on an iPhone or a Mac and mainly want your words typed accurately. You pay about a fifth as much, your speech is recognized on your own device instead of a server, and you can start without an account.</p>
+<p>Stay with Wispr Flow if you need Windows or Android, more than 25 languages, or an AI that rewrites and formats what you say.</p>
+
+<h2>Speakboard vs Wispr Flow at a glance</h2>
+<div class="tbl"><table>
+<thead><tr><th scope="col"><span class="skip">Feature</span></th><th scope="col">Speakboard</th><th scope="col">Wispr Flow</th></tr></thead>
+<tbody>
+<tr><th scope="row">Pro, paid yearly</th><td>$29.99 a year</td><td>$143.99 a year ($12 a month)</td></tr>
+<tr><th scope="row">Pro, paid monthly</th><td>$5.99</td><td>$15.00</td></tr>
+<tr><th scope="row">Free plan</th><td>1,500 words a week on iPhone, 3,000 on Mac</td><td>2,000 words a week on Mac and Windows. A weekly limit on iPhone and Android, with no number published</td></tr>
+<tr><th scope="row">Free trial of Pro</th><td>3 days, on the yearly plan</td><td>14 days</td></tr>
+<tr><th scope="row">Where speech becomes text</th><td>On your iPhone or Mac</td><td>In the cloud</td></tr>
+<tr><th scope="row">Account needed to dictate</th><td>No</td><td>Yes, you sign in during setup</td></tr>
+<tr><th scope="row">App Store privacy label: Data Used to Track You</th><td>None</td><td>Identifiers, Usage Data</td></tr>
+<tr><th scope="row">Works on</th><td>iPhone (iOS 17 or later) and Mac (macOS 14 or later)</td><td>Mac, Windows, iPhone (iOS 18.3 or later) and Android</td></tr>
+<tr><th scope="row">Languages</th><td>More than 25</td><td>More than 100</td></tr>
+<tr><th scope="row">AI rewriting, styles and snippets</th><td>No. The Mac app removes um and uh</td><td>Yes</td></tr>
+</tbody></table></div>
+
+<h2>Where Speakboard is better</h2>
+<ul>
+<li><strong>It costs a fifth as much.</strong> $29.99 a year against $143.99, or $5.99 a month against $15. Even Wispr Flow's student plan, at $72 a year, costs more than twice Speakboard's yearly plan.</li>
+<li><strong>Your voice is recognized on your device.</strong> Speakboard turns speech into text on your iPhone or Mac, and the audio is not sent to any server. Wispr Flow's data page says it plainly: "Transcription always occurs on the cloud." To be fair to them, they keep zero data retention agreements with their AI providers, and you can turn off the use of your data for training.</li>
+<li><strong>No account to start.</strong> Install it, let it download the speech model once, and dictate. You only need an account if you want one Pro subscription on both iPhone and Mac. Wispr Flow asks you to sign in during setup, and its iPhone keyboard hides dictation while you are signed out.</li>
+<li><strong>More free words on Mac.</strong> 3,000 a week, against Wispr Flow's 2,000.</li>
+<li><strong>Nothing under "Data Used to Track You".</strong> That section of Speakboard's App Store privacy label is empty. Wispr Flow's lists identifiers and usage data.</li>
+</ul>
+
+<h2>Where Wispr Flow is better</h2>
+<ul>
+<li><strong>Windows and Android.</strong> Speakboard only exists for iPhone and Mac.</li>
+<li><strong>AI editing.</strong> Wispr Flow cleans up filler words, formats your text and offers writing styles, a personal dictionary and snippets. Speakboard writes down what you say. On Mac it also drops um and uh, and that is all.</li>
+<li><strong>More languages.</strong> Over 100, against Speakboard's 25 or so.</li>
+<li><strong>A longer trial.</strong> 14 days free, against our 3.</li>
+<li><strong>The iPhone keyboard stays put.</strong> Wispr Flow's help page says its keyboard records on its own. Speakboard opens its app for the first dictation of each session to switch the microphone on. You go back to what you were doing, and the rest of that session's dictations happen right in the keyboard.</li>
+<li><strong>Teams and compliance.</strong> Team plans, SSO and audit logs on Enterprise, and Wispr Flow says it is SOC 2 Type 2 compliant and supports HIPAA. Speakboard has none of that.</li>
+<li><strong>Older Macs and a longer track record.</strong> Wispr Flow runs on macOS 12 and has more than 20,000 ratings on the US App Store. Speakboard needs macOS 14 and came out on November 30, 2026.</li>
+</ul>
+
+<h2>Switching from Wispr Flow</h2>
+<ol>
+<li><strong>iPhone:</strong> install Speakboard from the App Store, add its keyboard in Settings and allow Full Access. The app walks you through it.</li>
+<li><strong>Mac:</strong> download the app, allow the microphone and Accessibility, then hold Fn while you talk. You can pick another key.</li>
+<li><strong>Both:</strong> sign in with the same account on each if you want one Pro subscription for both.</li>
+<li><strong>Cancel Wispr Flow</strong> where you bought it. If you subscribed in the iPhone app, that is Settings, your name, Subscriptions.</li>
+</ol>
+""",
+  faq_h="Questions",
+  faqs=[("How much does Wispr Flow cost?", "Wispr Flow Pro costs $15 a month, or $144 a year if you pay yearly ($143.99 in the US App Store). The free plan includes 2,000 words a week on Mac and Windows. Team plans start at $18 per person per month, paid yearly."),
+        ("Is there a cheaper alternative to Wispr Flow?", "Yes. Speakboard costs $29.99 a year or $5.99 a month and works on iPhone and Mac, with a free plan of 1,500 words a week on iPhone and 3,000 on Mac. It does not rewrite your text with AI, and it has no Windows or Android app."),
+        ("Does Wispr Flow work offline?", "No. Its help pages say an internet connection is required and that dictation is transcribed in the cloud. Speakboard recognizes speech on your iPhone or Mac instead."),
+        ("Is Wispr Flow safe to use?", "Wispr Flow uploads your voice to transcribe it in the cloud. It says it is SOC 2 Type 2 compliant, keeps zero data retention agreements with its AI providers and lets you opt out of model training. If you would rather your voice stayed on your device, Speakboard never uploads the audio."),
+        ("Does Speakboard work on Windows or Android?", "No. Speakboard is for iPhone and Mac only. If you need Windows or Android, Wispr Flow covers them."),
+        ("Can one Speakboard subscription cover iPhone and Mac?", "Yes. Pro is tied to your Speakboard account, so it works on both once you sign in on each.")],
+  src_h="Sources, checked December 1, 2026",
+  src=WISPR_SRC + [("Wispr Flow on the App Store (US)", "https://apps.apple.com/us/app/wispr-flow/id6497229487"),
+                   ("Speakboard on the App Store (US)", "https://apps.apple.com/us/app/speech-to-text-speakboard/id6834709098")],
+  src_note="Speakboard facts come from our own app: version 1.0 for iPhone and 1.0.0 for Mac.",
+  cta_h="Try Speakboard", cta="Start on the free plan: 1,500 words a week on iPhone and 3,000 on Mac. Pro costs $29.99 a year, with a 3-day free trial."),
+ "es": dict(lang="es", path="/speakboard/es/alternativa-a-wispr-flow/", home="/speakboard/es/",
+  title="Alternativa a Wispr Flow para iPhone y Mac: Speakboard vs Wispr Flow (2026)",
+  desc="Speakboard vs Wispr Flow, revisado el 1 de diciembre de 2026: 34,99 € al año frente a 143,99 €, tu voz se reconoce en tu dispositivo y no en la nube, y en qué gana Wispr Flow.",
+  kicker="Alternativa a Wispr Flow · Actualizado el 1 de diciembre de 2026",
+  h1=("Una alternativa a Wispr Flow por", "un cuarto", "del precio"),
+  lead="Speakboard Pro cuesta 34,99 € al año. Wispr Flow Pro, 143,99 €. Las dos convierten tu voz en texto en el iPhone y el Mac. Aquí tienes lo que obtienes por esos 109 € de más y adónde va tu voz en cada una.",
+  disc="Speakboard es nuestra, tenlo en cuenta. Comprobamos cada precio y cada dato de esta página el 1 de diciembre de 2026 y enlazamos las fuentes al final. Donde Wispr Flow es mejor opción, lo decimos.",
+  bars=(("Wispr Flow Pro", "143,99 € al año", 100), ("Speakboard Pro", "34,99 € al año", 24.3)),
+  cap="Planes Pro anuales en la App Store de España el 1 de diciembre de 2026. Pagando al mes: 15,00 € Wispr Flow y 6,99 € Speakboard.",
+  body="""
+<h2>¿Es Speakboard una buena alternativa a Wispr Flow?</h2>
+<p>Sí, si dictas en el iPhone o en el Mac y lo que quieres es que tus palabras se escriban bien. Pagas menos de la cuarta parte, tu voz se reconoce en tu propio dispositivo y no en un servidor, y puedes empezar sin cuenta.</p>
+<p>Quédate con Wispr Flow si necesitas Windows o Android, más de 25 idiomas o una IA que reescriba y dé formato a lo que dices.</p>
+
+<h2>Speakboard vs Wispr Flow, de un vistazo</h2>
+<div class="tbl"><table>
+<thead><tr><th scope="col"><span class="skip">Característica</span></th><th scope="col">Speakboard</th><th scope="col">Wispr Flow</th></tr></thead>
+<tbody>
+<tr><th scope="row">Pro, pago anual</th><td>34,99 € al año</td><td>143,99 € al año</td></tr>
+<tr><th scope="row">Pro, pago mensual</th><td>6,99 €</td><td>15,00 €</td></tr>
+<tr><th scope="row">Plan gratis</th><td>1.500 palabras a la semana en iPhone y 3.000 en Mac</td><td>2.000 palabras a la semana en Mac y Windows. En iPhone y Android hay un límite semanal, sin cifra publicada</td></tr>
+<tr><th scope="row">Prueba gratis de Pro</th><td>3 días, en el plan anual</td><td>14 días</td></tr>
+<tr><th scope="row">Dónde se convierte la voz en texto</th><td>En tu iPhone o tu Mac</td><td>En la nube</td></tr>
+<tr><th scope="row">Cuenta para dictar</th><td>No hace falta</td><td>Sí, inicias sesión al configurarla</td></tr>
+<tr><th scope="row">Etiqueta de privacidad de la App Store: Datos usados para rastrearte</th><td>Ninguno</td><td>Identificadores, Datos de uso</td></tr>
+<tr><th scope="row">Funciona en</th><td>iPhone (iOS 17 o posterior) y Mac (macOS 14 o posterior)</td><td>Mac, Windows, iPhone (iOS 18.3 o posterior) y Android</td></tr>
+<tr><th scope="row">Idiomas</th><td>Más de 25</td><td>Más de 100</td></tr>
+<tr><th scope="row">Reescritura con IA, estilos y fragmentos</th><td>No. La app de Mac quita los «eh» y «um»</td><td>Sí</td></tr>
+</tbody></table></div>
+
+<h2>En qué es mejor Speakboard</h2>
+<ul>
+<li><strong>Cuesta menos de la cuarta parte.</strong> 34,99 € al año frente a 143,99 €, o 6,99 € al mes frente a 15 €. Hasta el plan de estudiante de Wispr Flow, 72 € al año, cuesta más del doble que el anual de Speakboard.</li>
+<li><strong>Tu voz se reconoce en tu dispositivo.</strong> Speakboard convierte la voz en texto en tu iPhone o tu Mac, y el audio no se envía a ningún servidor. La página de datos de Wispr Flow lo dice sin rodeos: «Transcription always occurs on the cloud», la transcripción siempre se hace en la nube. Para ser justos, tienen acuerdos de retención cero con sus proveedores de IA y puedes desactivar el uso de tus datos para entrenar modelos.</li>
+<li><strong>Sin cuenta para empezar.</strong> La instalas, dejas que descargue el modelo de voz una vez y dictas. Solo necesitas cuenta si quieres una suscripción Pro para iPhone y Mac. Wispr Flow te pide iniciar sesión al configurarla, y su teclado del iPhone oculta el dictado mientras no la has iniciado.</li>
+<li><strong>Más palabras gratis en Mac.</strong> 3.000 a la semana, frente a las 2.000 de Wispr Flow.</li>
+<li><strong>Nada en «Datos usados para rastrearte».</strong> Esa sección de la etiqueta de privacidad de Speakboard en la App Store está vacía. La de Wispr Flow incluye identificadores y datos de uso.</li>
+</ul>
+
+<h2>En qué es mejor Wispr Flow</h2>
+<ul>
+<li><strong>Windows y Android.</strong> Speakboard solo existe para iPhone y Mac.</li>
+<li><strong>Edición con IA.</strong> Wispr Flow quita muletillas, da formato al texto y tiene estilos de escritura, diccionario personal y fragmentos. Speakboard escribe lo que dices. En Mac, además, quita los «eh» y «um», y nada más.</li>
+<li><strong>Más idiomas.</strong> Más de 100, frente a los 25 y pico de Speakboard.</li>
+<li><strong>Una prueba más larga.</strong> 14 días gratis, frente a nuestros 3.</li>
+<li><strong>El teclado del iPhone no se mueve de tu app.</strong> La ayuda de Wispr Flow dice que su teclado graba por sí solo. Speakboard abre su app en el primer dictado de cada sesión para activar el micrófono. Vuelves a lo que estabas haciendo, y el resto de dictados de esa sesión se hacen en el propio teclado.</li>
+<li><strong>Equipos y normativa.</strong> Planes de equipo, SSO y registros de auditoría en Enterprise, y Wispr Flow dice que cumple SOC 2 Type 2 y admite HIPAA. Speakboard no tiene nada de eso.</li>
+<li><strong>Macs más antiguos y más recorrido.</strong> Wispr Flow funciona desde macOS 12 y tiene más de 20.000 valoraciones en la App Store de EE. UU. Speakboard necesita macOS 14 y salió el 30 de noviembre de 2026.</li>
+</ul>
+
+<h2>Cómo pasarte de Wispr Flow</h2>
+<ol>
+<li><strong>iPhone:</strong> instala Speakboard desde la App Store, añade su teclado en Ajustes y permite el acceso total. La app te guía.</li>
+<li><strong>Mac:</strong> descarga la app, permite el micrófono y la accesibilidad, y mantén pulsada la tecla Fn mientras hablas. Puedes elegir otra tecla.</li>
+<li><strong>Los dos:</strong> inicia sesión con la misma cuenta en cada uno si quieres una sola suscripción Pro.</li>
+<li><strong>Cancela Wispr Flow</strong> donde lo contrataste. Si te suscribiste en la app del iPhone: Ajustes, tu nombre, Suscripciones.</li>
+</ol>
+""",
+  faq_h="Preguntas frecuentes",
+  faqs=[("¿Cuánto cuesta Wispr Flow?", "Wispr Flow Pro cuesta 15 € al mes o 143,99 € al año en la App Store de España. En su web, 15 $ al mes o 144 $ al año. El plan gratis incluye 2.000 palabras a la semana en Mac y Windows. Los planes de equipo empiezan en 18 $ por persona y mes, pagando al año."),
+        ("¿Wispr Flow es gratis?", "Tiene un plan gratis con límite semanal: 2.000 palabras en Mac y Windows. En iPhone y Android también hay límite, pero no publica la cifra. Para dictar sin límite hay que pagar Pro. Speakboard también tiene plan gratis: 1.500 palabras a la semana en iPhone y 3.000 en Mac."),
+        ("¿Hay una alternativa más barata a Wispr Flow?", "Sí. Speakboard cuesta 34,99 € al año o 6,99 € al mes en la App Store de España y funciona en iPhone y Mac. No reescribe tu texto con IA y no tiene app para Windows ni Android."),
+        ("¿Wispr Flow funciona en español?", "Sí. Wispr Flow admite más de 100 idiomas, español incluido. Speakboard también dicta en español, en iPhone y en Mac."),
+        ("¿Wispr Flow funciona sin internet?", "No. Su ayuda dice que necesita conexión a internet y que el dictado se transcribe en la nube. Speakboard, en cambio, reconoce la voz en tu iPhone o tu Mac."),
+        ("¿Wispr Flow es seguro?", "Wispr Flow sube tu voz para transcribirla en la nube. Dice que cumple SOC 2 Type 2, que tiene acuerdos de retención cero con sus proveedores de IA y que puedes desactivar el uso de tus datos para entrenar modelos. Si prefieres que tu voz no salga de tu dispositivo, Speakboard no sube el audio."),
+        ("¿Speakboard funciona en Windows o Android?", "No. Speakboard es solo para iPhone y Mac. Si necesitas Windows o Android, Wispr Flow los cubre."),
+        ("¿Una suscripción sirve para iPhone y Mac?", "Sí. Pro va ligado a tu cuenta de Speakboard y funciona en los dos cuando inicias sesión en cada uno.")],
+  src_h="Fuentes, comprobadas el 1 de diciembre de 2026",
+  src=WISPR_SRC + [("Wispr Flow en la App Store (España)", "https://apps.apple.com/es/app/wispr-flow/id6497229487"),
+                   ("Wispr Flow en la App Store (EE. UU.)", "https://apps.apple.com/us/app/wispr-flow/id6497229487"),
+                   ("Speakboard en la App Store (España)", "https://apps.apple.com/es/app/voz-a-texto-speakboard/id6834709098")],
+  src_note="Los datos de Speakboard salen de nuestra propia app: versión 1.0 para iPhone y 1.0.0 para Mac.",
+  cta_h="Prueba Speakboard", cta="Empieza con el plan gratis: 1.500 palabras a la semana en iPhone y 3.000 en Mac. Pro cuesta 34,99 € al año, con 3 días de prueba gratis."),
+}
+
+
+def vs_page(v):
+    e = H.escape
+    t = T[v["lang"]]
+    url = SITE + v["path"]
+    a, em, b = v["h1"]
+    bars = "".join('<div class="bar%s"><p><span>%s</span><span>%s</span></p><i style="width:%s%%"></i></div>'
+                   % (" sb" if n.startswith("Speakboard") else "", e(n), e(p), w) for n, p, w in v["bars"])
+    faqs = "".join('<details><summary>%s</summary><p>%s</p></details>' % (e(q), e(x)) for q, x in v["faqs"])
+    src = "".join('<li><a href="%s" rel="nofollow">%s</a></li>' % (e(u), e(n)) for n, u in v["src"])
+    btns = '<div class="btns"><a class="btn mac" href="%s" download>%s%s</a><a class="btn ios" href="%s">%s%s</a></div>' % (DMG, LAPTOP, e(t["mac"]), STORE, PHONE, e(t["ios"]))
+    org = {"@type": "Organization", "name": "Saga Lab", "url": SITE + "/"}
+    ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "Article", "headline": v["title"], "description": v["desc"], "inLanguage": v["lang"],
+         "datePublished": "2026-12-01", "dateModified": "2026-12-01", "author": org, "publisher": org,
+         "mainEntityOfPage": url, "image": SITE + "/images/apps/speakboard/icon.webp"},
+        {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": x}} for q, x in v["faqs"]]}]}
+    jsonld = json.dumps(ld, ensure_ascii=False, indent=1).replace("</", "<\\/")
+    return f'''<!DOCTYPE html>
+<html lang="{v['lang']}">
+<head>
+<meta charset="UTF-8">
+<meta name="darkreader-lock">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{e(v['title'])}</title>
+<meta name="description" content="{e(v['desc'])}">
+<link rel="canonical" href="{url}">
+<link rel="alternate" hreflang="en" href="{SITE}{VS['en']['path']}">
+<link rel="alternate" hreflang="es" href="{SITE}{VS['es']['path']}">
+<link rel="alternate" hreflang="x-default" href="{SITE}{VS['en']['path']}">
+<meta property="og:title" content="{e(v['title'])}">
+<meta property="og:description" content="{e(v['desc'])}">
+<meta property="og:url" content="{url}">
+<meta property="og:type" content="article">
+<meta property="og:image" content="{SITE}/images/apps/speakboard/icon.webp">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#F2EDE4">
+<link rel="icon" href="/images/apps/speakboard/icon.webp" type="image/webp">
+<link rel="preload" href="/fonts/fredoka.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{{font-family:"Fredoka";src:url("/fonts/fredoka.woff2") format("woff2");font-weight:300 700;font-display:swap}}{CSS}{VS_CSS}</style>
+<script type="application/ld+json">
+{jsonld}
+</script>
+<script src="/umami.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">{e(t['skip'])}</a>
+<header class="top">
+  <a class="brand" href="{v['home']}"><img src="/images/apps/speakboard/icon.webp" alt="" width="36" height="36">Speakboard</a>
+  <nav aria-label="Speakboard"><a href="{v['home']}#pricing">{e(t['price'])}</a></nav>
+</header>
+<main id="main" class="art">
+  <article class="col">
+    <p class="kicker">{e(v['kicker'])}</p>
+    <h1>{e(a)} <span class="em">{e(em)}{UNDERLINE}</span> {e(b)}</h1>
+    <p class="lead">{e(v['lead'])}</p>
+    <p class="disc">{e(v['disc'])}</p>
+    <figure class="bars">{bars}<figcaption>{e(v['cap'])}</figcaption></figure>
+{v['body']}
+    <section class="sec-faq"><h2>{e(v['faq_h'])}</h2><div class="qs">{faqs}</div></section>
+    <section class="cta">{MASCOT}<h2>{e(v['cta_h'])}</h2><p>{e(v['cta'])}</p>{btns}</section>
+    <section class="srcs"><h2>{e(v['src_h'])}</h2><ul class="src">{src}</ul><p class="src">{e(v['src_note'])}</p></section>
+  </article>
+</main>
+<footer class="foot">
+  <div class="wide">
+    <span>&copy; 2026 Saga Lab</span>
+    <nav aria-label="Saga Lab"><a href="{t['home']}">{t['foot'][0]}</a><a href="{t['privu']}">{t['foot'][1]}</a><a href="{t['termsu']}">{t['foot'][2]}</a><a href="{t['supu']}">{t['foot'][3]}</a></nav>
+  </div>
+</footer>
+</body>
+</html>
+'''
+
+
 def main():
+    import os
     for t, p in ((T["en"], "speakboard/index.html"), (T["es"], "speakboard/es/index.html")):
         open(p, "w", encoding="utf-8").write(page(t))
+        print(p)
+    for v in VS.values():
+        p = v["path"].strip("/") + "/index.html"
+        os.makedirs(os.path.dirname(p), exist_ok=True)
+        open(p, "w", encoding="utf-8").write(vs_page(v))
         print(p)
 
 
