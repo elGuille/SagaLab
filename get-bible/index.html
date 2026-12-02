@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bible Videos: Audio &amp; Prayer</title>
+  <meta name="description" content="Watch Bible stories, listen to Scripture and pray with a daily devotional.">
+  <meta name="theme-color" content="#17110d">
+  <meta name="robots" content="noindex">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://aisagalab.com/get-bible/">
+  <meta property="og:title" content="Bible Videos: Audio &amp; Prayer">
+  <meta property="og:description" content="Bible stories, Scripture audio and daily prayer.">
+  <meta property="og:image" content="https://aisagalab.com/bible/icon.png">
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: system-ui, sans-serif;
+      color: #fff3de;
+      background: #17110d;
+    }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      background: radial-gradient(ellipse at 50% 18%, #422819, transparent 65%);
+    }
+    main {
+      width: min(29rem, calc(100% - 2.5rem));
+      box-sizing: border-box;
+      padding: 2.5rem 0;
+      text-align: center;
+    }
+    img {
+      width: 88px;
+      height: 88px;
+      border-radius: 20px;
+      border: 1px solid #dcae69;
+    }
+    h1 {
+      margin: 1.1rem 0 .65rem;
+      font: 600 clamp(2.15rem, 7vw, 3.1rem)/1.05 Georgia, serif;
+      letter-spacing: -.035em;
+    }
+    h1 span { display: block; }
+    p { margin: 0; color: #dec6aa; }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .75rem;
+      justify-content: center;
+      margin-top: 1.65rem;
+    }
+    a {
+      flex: 1 1 9rem;
+      padding: .85rem 1rem;
+      border: 1px solid #dcae69;
+      border-radius: .65rem;
+      background: #f8cf87;
+      color: #301b10;
+      text-decoration: none;
+      font-weight: 650;
+    }
+    a:hover { background: #ffe0ad; }
+    a:focus-visible { outline: 2px solid #fff3de; outline-offset: 4px; }
+  </style>
+</head>
+<body>
+  <main>
+    <img src="/bible/icon.png" alt="" width="88" height="88">
+    <h1>Bible Videos <span>Audio &amp; Prayer</span></h1>
+    <p>Bible stories, Scripture audio and daily prayer.</p>
+    <nav aria-label="Download Bible Videos">
+      <a id="ios-store" href="https://apps.apple.com/us/app/bible-videos-audio-prayer/id6833978906">App Store</a>
+      <a id="android-store" href="https://play.google.com/store/apps/details?id=com.sagalabs.biblevideo">Google Play</a>
+    </nav>
+  </main>
+  <script>
+    (() => {
+      const agent = navigator.userAgent;
+      const platform = navigator.userAgentData?.platform ?? navigator.platform;
+      const isAndroid = /Android/i.test(platform) || /Android/i.test(agent);
+      const isIPad = /Mac/i.test(platform) && navigator.maxTouchPoints > 1;
+      const isIOS = isIPad || /iPhone|iPad|iPod/i.test(`${platform} ${agent}`);
+      const store = isAndroid ? 'android-store' : isIOS ? 'ios-store' : null;
+
+      if (store) window.location.replace(document.getElementById(store).href);
+    })();
+  </script>
+</body>
+</html>
