@@ -87,6 +87,7 @@ PAGE = """<!DOCTYPE html>
 
 def render(*, path, lang, title, desc, og_title, body, jsonld,
            alternates="", og_type="article"):
+    from dora_article_links import add_dora_links
     depth = path.count("/")
     up = "../" * depth
     nav, footer = chrome(depth)
@@ -99,6 +100,7 @@ def render(*, path, lang, title, desc, og_title, body, jsonld,
     if lang == "ar":
         html = html.replace('<html lang="ar">', '<html lang="ar" dir="rtl">', 1)
     html = ct.retag(html, path)
+    html = add_dora_links(html, "aisagalab", path)
     full = os.path.join(ROOT, path)
     os.makedirs(os.path.dirname(full), exist_ok=True)
     open(full, "w", encoding="utf-8").write(html)
@@ -155,3 +157,5 @@ if __name__ == "__main__":
     # enlaces internos: «Related guides» en cada guia y «Guides» en cada ficha de app
     import related
     print("related: %d ficheros" % related.inject())
+    from dora_article_links import backfill
+    print("Dora (Android, iOS, web): %d artículos" % len(backfill("aisagalab")))
