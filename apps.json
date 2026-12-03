@@ -305,11 +305,11 @@
       "bundleId": "com.sagalabs.whisperkeys",
       "appStoreId": "6834709098",
       "title": "Speech to Text: Speakboard",
-      "subtitle": "Dictate on iPhone and Mac",
+      "subtitle": "Voice Dictation Keyboard",
       "iconUrl": "https://aisagalab.com/logos/apps/speakboard.png",
       "url": "https://apps.apple.com/app/id6834709098?pt=118348020&ct=moreby-{origin}",
       "title_es": "Voz a Texto: Speakboard",
-      "subtitle_es": "Dicta en iPhone y Mac"
+      "subtitle_es": "Teclado para dictar en iPhone"
     }
   ]
 }
