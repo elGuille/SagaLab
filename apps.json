@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-10-23",
+  "updated": "2026-12-03",
   "urlNote": "{origin} se sustituye por el id de la app que muestra la lista",
   "apps": [
     {
@@ -299,6 +299,17 @@
       "subtitle_zh-Hans": "每天3件事，做完最重要的",
       "title_zh-Hant": "每日待辦清單",
       "subtitle_zh-Hant": "每天3件事，做完最重要的"
+    },
+    {
+      "id": "speakboard",
+      "bundleId": "com.sagalabs.whisperkeys",
+      "appStoreId": "6834709098",
+      "title": "Speech to Text: Speakboard",
+      "subtitle": "Dictate on iPhone and Mac",
+      "iconUrl": "https://aisagalab.com/logos/apps/speakboard.png",
+      "url": "https://apps.apple.com/app/id6834709098?pt=118348020&ct=moreby-{origin}",
+      "title_es": "Voz a Texto: Speakboard",
+      "subtitle_es": "Dicta en iPhone y Mac"
     }
   ]
 }
