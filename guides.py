@@ -174,90 +174,66 @@ best way to hide photos on iPhone without iCloud</a> and
 PV_ES = dict(
     path="photo-vault/es/ocultar-fotos-iphone-sin-album-oculto.html",
     app_name="Photo Vault: Hide Pics Video",
-    h1="Cómo ocultar fotos en el iPhone sin el álbum Oculto (guía de Photo Vault)",
-    desc=("Paso a paso: saca las fotos privadas de la app Fotos a una bóveda con su propio código, sin "
-          "cuenta y sin nube salvo que tú la actives, y borra los originales para que de verdad desaparezcan de tu fototeca. "
-          "Escrito por quien hace Photo Vault."),
-    section="Guías", kicker="Guía de Photo Vault",
-    standfirst=("El álbum Oculto deja las fotos en tu fototeca y, con Fotos en iCloud, en iCloud. "
-                "Así se sacan de las dos, con lo que hay que vigilar."),
+    h1="Cómo guardar fotos y vídeos con contraseña en el iPhone",
+    desc=("Qué protege el álbum Oculto y cómo guardar fotos íntimas y vídeos con un PIN distinto "
+          "del código del iPhone. Comprueba el bloqueo y revisa dónde quedaron copias."),
+    section="Guías", kicker="Privacidad en el iPhone",
+    date={"es": "Actualizado el 3 de diciembre de 2026"},
+    modified_iso="2026-12-03",
+    standfirst=("Si compartes el código del iPhone con alguien, puedes guardar tus fotos íntimas y "
+                "vídeos detrás de un PIN que solo tú sepas."),
     intro="""
-<p><strong>Hacemos Photo Vault, la app que usa esta guía.</strong> Los pasos más
-importantes (borrar los originales y guardar una copia) sirven para cualquier app de
-bóveda.</p>
-
-<p>El álbum Oculto de Apple es gratis y viene de serie, y para mucha gente basta:
-desde iOS 16 está bloqueado y se abre con Face ID, Touch ID o el código. Pero una foto
-oculta sigue formando parte de tu fototeca. Si tienes Fotos en iCloud,
-<a href="%(hidden)s" target="_blank" rel="noopener">Apple dice que lo que ocultas en un
-dispositivo se oculta también en los demás</a>, así que también está en iCloud. Y
-quien sepa el código de tu iPhone puede abrirlo.</p>
-
-<p>Para que una foto salga de la fototeca del todo, tiene que vivir en otro sitio: una
-app de bóveda que la guarde en su propio espacio del iPhone, con su propio bloqueo.</p>
-""" % dict(hidden=HIDDEN_ES),
+<h2>¿Puede alguien abrir el álbum Oculto si conoce el código del iPhone?</h2>
+<p>En el uso habitual, el código del iPhone puede servir para abrir el álbum Oculto. Fotos lo bloquea
+por defecto desde iOS 16, pero el álbum usa la autenticación del propio iPhone. Ocultar una foto
+la quita de la vista normal de la fototeca. Si tienes Fotos en iCloud, también se oculta en los
+otros dispositivos sincronizados. <a href="https://support.apple.com/es-es/104987">Cómo funciona el álbum Oculto</a>.</p>
+<p>Si solo quieres evitar que una foto aparezca al pasar por el carrete, el álbum Oculto es la
+opción gratuita más sencilla. Mantén pulsada la foto o el vídeo, toca <strong>Ocultar</strong> y confirma.
+Puedes encontrarlo luego en Fotos, bajo <strong>Utilidades → Oculto</strong>.</p>
+<p>Si quieres un PIN distinto del que usas para desbloquear el móvil, puedes guardar las fotos en
+una bóveda aparte. <strong>Hacemos Photo Vault</strong>, la app que usamos para mostrar los pasos.</p>
+""",
     steps=[
-        ("Instala Photo Vault y ponle un código.",
-         'Descarga <a href="%s">Photo Vault</a> del App Store, ábrela y elige un código; puedes '
-         "añadir Face ID o Touch ID. No hay que crear ninguna cuenta." % PV_STORE),
-        ("Crea un álbum.",
-         "Haz un álbum por tema. Si quieres, ponle a un álbum su propia contraseña además del bloqueo "
-         "de la app, para poder abrir la bóveda delante de alguien sin abrir ese álbum."),
-        ("Importa las fotos.",
-         "Añade fotos y vídeos de tu fototeca. Photo Vault los copia a su propio espacio en el iPhone; "
-         "no se sube nada."),
-        ("Borra los originales de Fotos.",
-         "Importar hace una copia, no quita la foto de tu fototeca. Vuelve a la app Fotos y borra las "
-         "fotos que has importado."),
-        ("Vacía Eliminado.",
-         "Las fotos borradas se quedan en Fotos, Álbumes, Eliminado hasta 30 días. Ábrelo y bórralas "
-         "también ahí, o seguirán en el móvil y, con Fotos en iCloud, en iCloud."),
-        ("Haz las fotos nuevas dentro de la bóveda.",
-         "Usa la cámara de Photo Vault para lo privado a partir de ahora: esas fotos nunca pasan por tu "
-         "carrete, así que no hay nada que borrar después."),
-        ("Oculta la app, si quieres.",
-         "Cambia el icono por el de Calculadora, Notas o Tiempo, y activa el bloqueo boca abajo: al "
-         "poner el móvil boca abajo salta a Safari, Mensajes o Calendario."),
-        ("Guarda una copia.",
-         "Activa la copia opcional en iCloud (Premium), que guarda la bóveda cifrada de extremo a extremo en tu "
-         "propio iCloud, o en Ajustes, Copia de seguridad, exporta toda la bóveda a un archivo cerrado con una "
-         "contraseña que eliges tú y guárdalo en Archivos, en un ordenador o en tu propio iCloud Drive. Sin "
-         "ninguna de las dos, las fotos se pierden con el móvil."),
+        ("Elige un PIN propio para la bóveda.",
+         'Descarga <a href="%s" data-ios-only target="_blank" rel="noopener">Photo Vault para iPhone</a> '
+         "y, al abrirla, crea un código que solo tú sepas. Puedes guardar una foto o un vídeo gratis "
+         "para comprobar cómo funciona." % PV_STORE),
+        ("Revisa cómo se recupera ese PIN.",
+         "En <strong>Configuración → Privacidad y seguridad</strong>, comprueba que <strong>Recuperar con "
+         "código del iPhone</strong> esté desactivado si otras personas conocen ese código. Si olvidas "
+         "el PIN y no puedes verificar tu identidad con Face ID o Touch ID, podrías perder el acceso."),
+        ("Prueba con una foto o un vídeo cualquiera.",
+         "Abre un álbum en Photo Vault, toca <strong>+</strong> y elige el archivo. Vuelve a la pantalla "
+         "de inicio del iPhone y entra otra vez en Photo Vault. Comprueba que se bloquea y que puedes "
+         "abrir el archivo tras desbloquearla."),
+        ("Comprueba la copia antes de quitar el original.",
+         "Si quieres borrar el original de la fototeca, usa <strong>Eliminar de Fotos</strong> cuando "
+         "Photo Vault te lo ofrezca y confirma en iOS. También puedes borrarlo desde Fotos. Después, "
+         "revisa <strong>Utilidades → Eliminado recientemente</strong>, donde puede seguir hasta 30 días. "
+         "Bórralo de ahí solo cuando hayas abierto la copia de la bóveda y sepas qué copia quieres conservar."),
     ],
     after="""
-<h2>Qué hace Photo Vault y qué no</h2>
-
-<p>Guarda fotos y vídeos en el iPhone, fuera de la fototeca, detrás de Face ID, Touch
-ID o un código, con contraseña opcional por álbum. No hay cuenta ni servidor. No se sube nada salvo que actives su copia opcional en iCloud (Premium), que guarda la bóveda en tu propio iCloud, cifrada de extremo a extremo para que solo tú puedas abrirla. La bóveda queda fuera de las copias normales de iCloud y sus
-archivos usan la Protección de datos de iOS, así que no se pueden leer con el iPhone
-bloqueado. <a href="../../photo-vault-security.html">Cómo protege tus archivos</a> (en inglés).</p>
-
-<p>Sin la copia en iCloud no hace copias por su cuenta: exportas el archivo de copia cuando tú quieras. Es solo para iPhone y se apoya en la Protección de datos de iOS,
-no en un cifrado propio por archivo. Se descarga gratis y se puede probar; Premium, con
-7 días gratis y después anual, desbloquea elementos ilimitados y la copia en iCloud, y lo
-que guardaste sigue accesible si se acaba.</p>
-
-<p>Sin ninguna app: <a href="ocultar-fotos-iphone-sin-instalar-app.html">cómo ocultar fotos en el iPhone sin instalar ninguna app</a>. Otras formas de hacerlo, comparadas con honestidad:
-<a href="../../blog/es/como-ocultar-fotos-iphone-sin-icloud.html">cómo ocultar fotos en
-iPhone sin iCloud</a> y <a href="../../blog/es/apps-para-ocultar-fotos-iphone.html">las
-mejores apps para ocultar fotos en iPhone</a>.</p>
+<h2>Dónde quedan las copias</h2>
+<p>Photo Vault guarda el archivo importado en el iPhone. Puedes exportar una copia cifrada o activar
+la copia opcional en tu iCloud desde <strong>Configuración → iCloud y copia de seguridad</strong>.
+Una copia fuera del móvil te permite recuperar la bóveda si pierdes el iPhone.</p>
+<p>Si usas Fotos en iCloud, borrar el original desde Fotos afecta también a los dispositivos
+sincronizados. Revisa por separado las copias que guardaste en Archivos, enviaste por chat o compartiste
+con otras personas. <a href="https://support.apple.com/es-es/104967">Qué pasa cuando borras una foto o vídeo de Fotos</a>.</p>
+<p>Si necesitas guardar más de un elemento a la vez, Photo Vault ofrece un plan de pago.
+Para elegir entre varias apps, consulta la <a href="../../blog/es/mejores-apps-ocultar-fotos-contrasena-por-album.html">comparativa de bóvedas con contraseña por álbum</a>.</p>
 """,
     faq=[
-        ("¿Importar una foto en una app de bóveda la borra de Fotos?",
-         "En Photo Vault no: importar hace una copia. Borra el original en la app Fotos y después vacía "
-         "Eliminado, o la foto seguirá en tu fototeca."),
-        ("¿Basta con el álbum Oculto?",
-         "Para mucha gente, sí. Desde iOS 16 está bloqueado con Face ID, Touch ID o el código. Pero las "
-         "fotos siguen en tu fototeca, y en iCloud si tienes Fotos en iCloud."),
-        ("¿Se suben a algún sitio las fotos de Photo Vault?",
-         "Solo si tú quieres. No hay cuenta ni servidor, y la bóveda queda fuera de las copias normales de "
-         "iCloud. Solo la copia opcional en iCloud (Premium) la sube, cifrada de extremo a extremo, a tu propio iCloud."),
-        ("¿Qué pasa con mis fotos ocultas si pierdo el iPhone?",
-         "Se pierden, salvo que hayas exportado una copia o activado la copia opcional en iCloud. Expórtala "
-         "desde Ajustes, Copia de seguridad y guarda el archivo fuera del móvil."),
-        ("¿Cómo paso la bóveda a un iPhone nuevo?",
-         "Activa la copia opcional en iCloud y restáurala en el nuevo, o exporta una copia en el iPhone viejo, "
-         "mándala al nuevo por AirDrop o Archivos y restáurala allí con la misma contraseña."),
+        ("¿Puedo poner un PIN propio al álbum Oculto?",
+         "El álbum Oculto usa la autenticación del iPhone. Para poner un PIN distinto a tus fotos y "
+         "vídeos puedes guardarlos en una app de bóveda con código propio."),
+        ("¿Importar una foto en Photo Vault la borra de Fotos?",
+         "Al importar se crea una copia. Si quieres quitar el original, confirma Eliminar de Fotos "
+         "o bórralo desde la fototeca. Después comprueba Eliminado recientemente."),
+        ("¿Tengo que subir mis fotos privadas a iCloud?",
+         "Puedes guardar la bóveda en el iPhone y exportar una copia cifrada cuando quieras. "
+         "La copia de la bóveda en iCloud es opcional y forma parte del plan de pago."),
     ],
 )
 

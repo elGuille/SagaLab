@@ -72,6 +72,7 @@ def site_ct(app_id, site="aisagalab"):
 PAGE_CT = {
     ("blog/best-apps-all-ai-models-one-place-iphone.html", "1662608035"): "aisagalab-askai-all-models",
     ("blog/ja/best-apps-all-ai-models-one-place-iphone.html", "1662608035"): "aisagalab-askai-all-models-ja",
+    ("photo-vault/es/ocultar-fotos-iphone-sin-album-oculto.html", "1532670722"): "sl-pv-fotos-contrasena-es",
 }
 
 
@@ -112,6 +113,8 @@ def play_url(app_id, path, site="aisagalab"):
 def add_play(html, path, site="aisagalab"):
     def sub(m):
         attrs = m.group(1) + m.group(3)
+        if "data-ios-only" in attrs:
+            return m.group(0)
         extra = ' target="_blank" rel="noopener"' if "target=" in attrs else ""
         u = play_url(m.group(2), path, site)
         if 'class="cta"' in attrs:
