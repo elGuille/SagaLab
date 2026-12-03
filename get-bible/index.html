@@ -85,6 +85,15 @@
       const isIPad = /Mac/i.test(platform) && navigator.maxTouchPoints > 1;
       const isIOS = isIPad || /iPhone|iPad|iPod/i.test(`${platform} ${agent}`);
       const store = isAndroid ? 'android-store' : isIOS ? 'ios-store' : null;
+      // ?ct=ig-pt etc.: one link per social account, measured as an App Store campaign
+      // and as a Play install referrer.
+      const ct = (new URLSearchParams(location.search).get('ct') || '').toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 40);
+      if (ct) {
+        document.getElementById('ios-store').href =
+          `https://apps.apple.com/app/apple-store/id6833978906?pt=118348020&ct=${ct}&mt=8`;
+        document.getElementById('android-store').href +=
+          `&referrer=${encodeURIComponent(`utm_source=${ct}&utm_medium=social`)}`;
+      }
 
       if (store) window.location.replace(document.getElementById(store).href);
     })();
