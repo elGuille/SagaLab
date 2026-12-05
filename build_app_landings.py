@@ -198,7 +198,7 @@ def page(a):
 
 # Estas apps tienen su página propia en la raíz (restyle_app_pages.py);
 # apps/<slug>.html de estas es solo una redirección y no se regenera.
-OWN_PAGE = {"dora", "pinku", "photo-vault", "ask-ai", "brainy", "drop", "crypton", "3-tasks"}
+OWN_PAGE = {"dora", "pinku", "photo-vault", "ask-ai", "brainy", "drop", "crypton", "3-tasks", "bible-videos"}
 
 
 def main():
