@@ -87,5 +87,13 @@
   </div>
 </footer>
 <script src="/studio.js" defer></script>
+<script>
+(function(){
+  var m=/[?&]ct=([a-z0-9-]{1,40})/i.exec(location.search); if(!m) return;
+  var ct=m[1].toLowerCase();
+  document.querySelectorAll('a[href*="apps.apple.com"]').forEach(function(a){ a.href=a.href.replace(/([?&]ct=)[^&]*/,'$1'+ct); });
+  document.querySelectorAll('a[href*="play.google.com"]').forEach(function(a){ a.href=a.href.replace(/utm_source%3D[^%&]*/,'utm_source%3D'+ct); });
+})();
+</script>
 </body>
 </html>
