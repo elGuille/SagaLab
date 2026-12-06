@@ -438,44 +438,33 @@ body.landing { background: var(--bg); min-height: 100vh; overflow-x: clip; }
   background: radial-gradient(650px circle at var(--mx) var(--my), rgba(255, 122, 168, 0.24), transparent 70%); }
 .closing .glow { opacity: 1; }
 
-/* Light landing (body.landing.light): white page, dark ink. Only the pages that add the modifier change. */
-html:has(body.landing.light) { background: #fff; color-scheme: light; }
-body.landing.light { --bg: #fff; background: #fff; color: #111; }
-.landing.light :focus-visible { outline-color: #111; }
-.landing.light .brand, .landing.light .l-back { color: #111; }
-.landing.light .l-desc { color: rgba(17, 17, 17, .78); }
-.landing.light .platform { color: #111; opacity: .7; }
-.landing.light .btn-light { background: #111; color: #fff; box-shadow: none; }
-.landing.light .l-hero .app-id img { box-shadow: 0 14px 30px -14px rgba(0, 0, 0, .35); }
-.landing.light .l-shots img { box-shadow: 0 40px 70px -34px rgba(0, 0, 0, .45); }
-.landing.light .feat-phone img { box-shadow: 0 50px 80px -40px rgba(0, 0, 0, .45); }
-.landing.light .l-foot, .landing.light .l-foot a { color: rgba(17, 17, 17, .6); }
-.landing.light .l-foot a:hover { color: #111; }
-.landing.light .l-foot .foot-more summary, .landing.light .l-foot .foot-more p { color: rgba(17, 17, 17, .6); }
-.landing.light .l-more-body { background: #f5f5f7; border-color: rgba(0, 0, 0, .08); color: rgba(17, 17, 17, .88); }
-.landing.light .l-more-body h2, .landing.light .l-more-body h3, .landing.light .l-more-body th, .landing.light .l-more-body summary,
-.landing.light .l-more-body a, .landing.light .l-more-body ul.features b, .landing.light .l-more-body .dora-stat strong { color: #111; }
-.landing.light .l-more-body a { text-decoration-color: rgba(17, 17, 17, .4); }
-.landing.light .l-more-body a:hover { text-decoration-color: #111; }
-.landing.light .l-more-body ul.features li, .landing.light .l-more-body .dora-card, .landing.light .l-more-body .dora-guide, .landing.light .l-more-body .dora-proof { background: #fff; border-color: rgba(0, 0, 0, .1); }
-.landing.light .l-more-body .dora-guide:hover { background: #ececf0; }
-.landing.light .l-more-body .dora-pills span { background: rgba(0, 0, 0, .07); }
-.landing.light .l-more-body .dora-stat span, .landing.light .l-more-body .note, .landing.light .l-more-body .dora-note,
-.landing.light .l-more-body .dora-decision span, .landing.light .l-more-body .dora-price small, .landing.light .l-more-body .dora-price--head,
-.landing.light .l-more-body .dora-section__head p, .landing.light .l-more-body .app-guides h2, .landing.light .l-more-body .app-guides p { color: rgba(17, 17, 17, .7); }
-.landing.light .l-more-body .app-guides a { color: rgba(17, 17, 17, .65); }
-.landing.light .l-more-body .app-guides a:hover { color: #111; }
-.landing.light .l-more-body th, .landing.light .l-more-body td, .landing.light .l-more-body .dora-decision, .landing.light .l-more-body .dora-price,
-.landing.light .l-more-body details, .landing.light .l-more-body details + :not(details) { border-color: rgba(0, 0, 0, .12); }
-.landing.light .l-more-body .dora-bubble { background: #fff; border: 1px solid rgba(0, 0, 0, .1); }
-
-/* White home card (Dora): dark ink on #fff */
-.ficha-white { color: #111; }
-.ficha-white::before { background: none; }
-.ficha-white .platform { color: #111; opacity: .7; }
-.ficha-white .links .btn.alt { background: #111; color: #fff; border-color: transparent; }
-.ficha-white .app-id img { box-shadow: 0 10px 24px -12px rgba(0, 0, 0, .35); }
-.ficha-white .shots img { box-shadow: 0 26px 46px -22px rgba(0, 0, 0, .45); }
-.ficha-white .card-link::after { color: #111; background: rgba(0, 0, 0, .06); border-color: rgba(0, 0, 0, .18); }
-.ficha-white .card-link:focus-visible { outline-color: #111; }
-.ficha-white:hover .card-link::after, .ficha-white:has(.card-link:focus-visible) .card-link::after { background: #111; color: #fff; }
+/* Light homepage (body.home-light): near-white page, dark ink, particle canvas behind. Only index.html sets the class. */
+html:has(body.home-light) { background: #fafafa; color-scheme: light; }
+body.home-light { background: transparent; color: #111; --text-2: rgba(17, 17, 17, .72); --text-3: rgba(17, 17, 17, .56); }
+.home-light :focus-visible { outline-color: #111; }
+.home-light .ficha :focus-visible { outline-color: #fff; }
+.home-light .hero, .home-light .closing { background: transparent; }
+.home-light .glow { display: none; }
+.home-light .hero h1 em { color: #e0115f; }
+.home-light .btn-light { background: #111; color: #fff; box-shadow: 0 10px 22px -12px rgba(0, 0, 0, .5); }
+.home-light .btn-ghost { color: #111; border-color: rgba(17, 17, 17, .28); background: rgba(255, 255, 255, .6); }
+.home-light .btn-ghost:hover { background: rgba(17, 17, 17, .06); }
+.home-light .fan figure { box-shadow: 0 30px 55px -24px rgba(0, 0, 0, .45), 0 0 0 1px rgba(0, 0, 0, .08); }
+.home-light .closing h2 { color: #111; }
+.home-light .closing .draft { box-shadow: 0 30px 50px -28px rgba(0, 0, 0, .35); border: 1px solid rgba(0, 0, 0, .08); }
+.home-light .foot { border-top-color: rgba(0, 0, 0, .12); }
+.home-light .foot a { color: rgba(17, 17, 17, .72); }
+.home-light .foot a:hover { color: #111; }
+.home-light .foot .foot-guides a, .home-light .foot .foot-cols a, .home-light .foot-cols a { color: rgba(17, 17, 17, .56); }
+.home-light .foot .foot-guides a:hover, .home-light .foot .foot-cols a:hover { color: #111; }
+.home-light .foot-more summary { color: rgba(17, 17, 17, .6); }
+.home-light .foot-more summary:hover, .home-light .foot-cols h3 { color: #111; }
+.home-light .nav-menu-btn { color: #111; border-color: rgba(17, 17, 17, .25); }
+@media (min-width: 761px) {
+  .home-light .nav-links a { color: rgba(17, 17, 17, .72); }
+  .home-light .nav-links a:hover, .home-light .nav-links a[aria-current="page"] { color: #111; }
+  .home-light .nav-links a:hover { background: rgba(0, 0, 0, .06); }
+  .home-light .nav-links a.btn { color: #fff; background: #111; }
+  .home-light .nav-links a.btn:hover { color: #fff; background: #111; }
+}
+.home-bg { position: fixed; inset: 0; width: 100vw; height: 100vh; z-index: -1; pointer-events: none; opacity: .85; }
