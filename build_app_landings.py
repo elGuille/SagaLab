@@ -74,7 +74,7 @@ APPS = [
      [("Brainy in detail", "../brainy.html")]),
     ("carscreen", "carscreen", "CarScreen", "Parked video · iPhone",
      "Watch your videos on your car screen.",
-     "Park the car and test the screen with a free five-second clip. On compatible displays, play your videos from Photos, Files or an M3U playlist with one purchase.",
+     "Park the car and test the screen with a free five-second clip. On compatible displays, play your videos from Photos, Files or an M3U playlist.",
      "linear-gradient(150deg,#393c43 0%,#1a1c21 60%,#090a0c 100%)",
      [("App Store", AS("6833951195"))],
      [1, 2, 3],
