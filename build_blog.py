@@ -134,6 +134,7 @@ if __name__ == "__main__":
         print("%-42s %6d bytes" % (path, size))
     import dictation_email
     dictation_email.build(render)
+    dictation_email.build_ja(render)
     import dictation_message
     for path, size in dictation_message.build(render, hreflang):
         print("%-42s %6d bytes" % (path, size))
