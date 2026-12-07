@@ -70,6 +70,7 @@ def site_ct(app_id, site="aisagalab"):
 # Excepciones al ct unico: paginas cuyas descargas se miden aparte en App Store Connect -> Campaigns.
 # Ask AI, 26 nov 2026 (palanca 3 del informe de crecimiento): la comparativa «all AI models in one place».
 PAGE_CT = {
+    ("blog/best-speech-to-text-apps-for-email-iphone-mac.html", "6834709098"): "saga-email-en",
     ("blog/best-apps-all-ai-models-one-place-iphone.html", "1662608035"): "aisagalab-askai-all-models",
     ("blog/ja/best-apps-all-ai-models-one-place-iphone.html", "1662608035"): "aisagalab-askai-all-models-ja",
     ("photo-vault/es/ocultar-fotos-iphone-sin-album-oculto.html", "1532670722"): "sl-pv-fotos-contrasena-es",

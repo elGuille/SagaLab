@@ -361,6 +361,7 @@ INDEX_EN = """
         </p>
         <div class="article-body">
         <ul class="post-list">
+            <li><a href="/blog/best-speech-to-text-apps-for-email-iphone-mac.html">Best speech-to-text apps for writing email on iPhone and Mac</a><p>Dictate a reply in Apple Mail, draft a formal email in Google Docs, or use a dictation keyboard. See which workflow fits and what to check before sending.</p></li>
             <li><a href="ja/pokeca-kataban-doko.html" lang="ja">ポケカの型番はどこ？ ピカチュウで覚えるカード番号の見方</a> <small>日本語</small></li>
             <li>
                 <a href="do-local-ai-apps-send-data-mac-test.html">Do local AI apps send your data to the internet? We watched Ollama, LM Studio and Pinku on a Mac</a>
