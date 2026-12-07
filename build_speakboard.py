@@ -213,6 +213,7 @@ def page(t):
     <p class="lead">{e(t['lead'])}</p>
     {btns}
     <p class="note">{e(t['macn'])}</p>
+    <p class="note"><a href="{'/blog/dictate-a-text-message-iphone.html' if t['lang']=='en' else '/blog/es/dictar-mensaje-texto-iphone.html'}">{'Time a message by voice and by hand' if t['lang']=='en' else 'Cronometra un mensaje dictado y escrito a mano'}</a></p>
     {MASCOT}
   </div></section>
   <section class="how" id="how"><div class="wide"><h2>{e(t['how'])}</h2><ol class="steps">{steps}</ol></div></section>
