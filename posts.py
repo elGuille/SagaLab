@@ -361,6 +361,7 @@ INDEX_EN = """
         </p>
         <div class="article-body">
         <ul class="post-list">
+            <li><a href="ja/pokeca-kataban-doko.html" lang="ja">ポケカの型番はどこ？ ピカチュウで覚えるカード番号の見方</a> <small>日本語</small></li>
             <li>
                 <a href="do-local-ai-apps-send-data-mac-test.html">Do local AI apps send your data to the internet? We watched Ollama, LM Studio and Pinku on a Mac</a>
                 <p>A network test on 20 October 2026: what each app connects to when you open it,

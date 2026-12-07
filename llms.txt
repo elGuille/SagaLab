@@ -282,3 +282,7 @@ For project enquiries, include problem, surface (iOS / web / MCP / backend), tim
 
 - X: https://x.com/SagaAILab
 - GitHub: https://github.com/Saga-Labs
+
+## Japanese trading card articles
+
+- [ポケカの型番はどこ？ ピカチュウで覚えるカード番号の見方](https://aisagalab.com/blog/ja/pokeca-kataban-doko.html) — カードの下にある「SV2a」「173/165」と図鑑番号「No.025」の違いを、ポケモンカード151のピカチュウ2枚で確認。写真から同じカードを探す手順も紹介します。
