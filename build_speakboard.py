@@ -212,6 +212,7 @@ def page(t):
     <h1>{e(first)} <span class="em">{e(rest)}{UNDERLINE}</span></h1>
     <p class="lead">{e(t['lead'])}</p>
     {btns}
+    <p class="note"><a href="/speakboard/demo/?utm_source=sagalab">{'Watch a 10-second iPhone dictation demo' if t['lang']=='en' else 'Ver la demo de dictado de 10 segundos (en inglés)'}</a></p>
     <p class="note">{e(t['macn'])}</p>
     <p class="note"><a href="{'/blog/dictate-a-text-message-iphone.html' if t['lang']=='en' else '/blog/es/dictar-mensaje-texto-iphone.html'}">{'Time a message by voice and by hand' if t['lang']=='en' else 'Cronometra un mensaje dictado y escrito a mano'}</a></p>
     {MASCOT}
@@ -504,6 +505,8 @@ def vs_page(v):
 
 
 def main():
+    from speakboard_demo import build as build_demo
+    build_demo()
     import os
     for t, p in ((T["en"], "speakboard/index.html"), (T["es"], "speakboard/es/index.html")):
         open(p, "w", encoding="utf-8").write(page(t))

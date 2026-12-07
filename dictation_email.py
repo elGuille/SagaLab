@@ -54,6 +54,9 @@ def render_email(render, lang, path, title, desc, body, date):
               "datePublished": "2026-12-07", "inLanguage": lang,
               "author": {"@type": "Organization", "name": "Saga Labs", "url": site},
               "mainEntityOfPage": site + path}
+    demo_path = "/speakboard/ja/demo/" if lang == "ja" else "/speakboard/demo/"
+    demo_label = "iPhoneの音声入力を10秒の動画で見る" if lang == "ja" else "Watch a 10-second iPhone dictation example"
+    body += f'<p><a href="{demo_path}?utm_source=sagalab">{demo_label}</a></p>'
     article = f'<article><h1>{title}</h1><p class="article-meta">Saga Labs · <time datetime="2026-12-07">{date}</time> · <a href="/{other}">{label}</a></p><div class="article-body">{body}</div></article>'
     return render(path=path, lang=lang, title=title + " | Saga Labs", og_title=title,
                   desc=escape(desc, quote=True), body=article, jsonld=json.dumps(schema, ensure_ascii=False), alternates=alternates)

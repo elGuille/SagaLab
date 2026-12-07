@@ -288,6 +288,8 @@ For project enquiries, include problem, surface (iOS / web / MCP / backend), tim
 - [ポケカの型番はどこ？ ピカチュウで覚えるカード番号の見方](https://aisagalab.com/blog/ja/pokeca-kataban-doko.html) — カードの下にある「SV2a」「173/165」と図鑑番号「No.025」の違いを、ポケモンカード151のピカチュウ2枚で確認。写真から同じカードを探す手順も紹介します。
 
 - [iPhoneとMacでメールを音声入力するには？ 返信・長文・共同編集で使い分ける](https://aisagalab.com/blog/ja/best-speech-to-text-apps-for-email-iphone-mac.html): メールの返信には標準の音声入力、共同で確認する案内にはGoogle ドキュメント。操作手順と、色や納期の誤変換を見つける例文を紹介します。
+- [Dictate a reply on iPhone](https://aisagalab.com/speakboard/demo/): See how an iPhone voice keyboard turns a spoken message into a draft you can check before sending.
+- [iPhoneで返信を音声入力する](https://aisagalab.com/speakboard/ja/demo/): キーボードのマイクをタップして、話した言葉を返信の下書きに。音声入力から送信前の確認までを10秒の例で紹介します。
 - [Best speech-to-text apps for writing email on iPhone and Mac](https://aisagalab.com/blog/best-speech-to-text-apps-for-email-iphone-mac.html): Dictate a reply in Apple Mail, draft a formal email in Google Docs, or use a dictation keyboard. See which workflow fits and what to check before sending.
 - [How to dictate a text message on iPhone](https://aisagalab.com/blog/dictate-a-text-message-iphone.html): Send words your recipient can skim. Try the same message by voice and by hand, including the time it takes to fix mistakes.
 
