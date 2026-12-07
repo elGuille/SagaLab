@@ -190,8 +190,9 @@ GROUPS = {
         "es": (["blog/es/mejores-apps-ver-videos-carplay.html", "blog/es/mejores-apps-widgets-carplay.html"], []),
     },
     "Bible Videos": {
-        "en": (["blog/best-bible-stories-apps-adults.html"], []),
-        "es": (["blog/es/mejores-apps-historias-biblia-adultos.html"], []),
+        "en": (["blog/best-bible-apps-for-beginners.html", "blog/bible-verses-about-hope.html", "blog/best-bible-stories-apps-adults.html"], []),
+        "es": (["blog/es/mejores-apps-biblia-para-principiantes.html", "blog/es/versiculos-de-esperanza-biblia.html", "blog/es/mejores-apps-historias-biblia-adultos.html"], []),
+        "pt": (["blog/pt/melhores-apps-biblia-para-iniciantes.html", "blog/pt/versiculos-de-esperanca-biblia.html"], []),
     },
 }
 
@@ -235,7 +236,7 @@ def guide_block(path, lang, pages, external, i):
         items.append(_li(url, t, ext=True))
     if len(items) < 2:
         return ""
-    head = {"en": "Related guides", "fr": "Guides associés"}.get(lang, "Guías relacionadas")
+    head = {"en": "Related guides", "fr": "Guides associés", "pt": "Guias relacionados"}.get(lang, "Guías relacionadas")
     return '%s\n<h2>%s</h2>\n<ul class="related-guides">\n%s\n</ul>\n%s\n' % (START, head, "\n".join(items), END)
 
 
