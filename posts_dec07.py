@@ -133,7 +133,7 @@ B["en"] = dict(
            "the days you prayed show on a calendar. It has the whole World English Bible in the app with no connection needed, a verse widget for the Home Screen and Lock Screen, "
            "Siri and Control Center shortcuts, 8 guided Christian meditations, Bible chapters read aloud, and short cinematic videos of Bible stories: Moses and the Red Sea, Jonah, "
            "Daniel in the lions' den, the wedding at Cana, the Nativity, and David and Goliath. The app is available for " + a(BV, "iPhone") + " and Android and "
-           "is in English and Spanish. Its page on this site is <a href=\"../apps/bible-videos.html\">here</a>.</p>"
+           "is in English on iPhone and in English and Spanish on Android (Spanish on iPhone is coming). Its page on this site is <a href=\"../apps/bible-videos.html\">here</a>.</p>"
            "<p>Prices: the Bible, the daily prayer and the widgets are free. Premium unlocks every video and every audio, including the spoken Daily Word; it costs $0.29 for the first week, then $9.99 a week, "
            "or $29.99 a year.</p>"
            "<p>What it does not do: it has only one Bible text (the World English Bible), no choice of translations, and its listing mentions no reading plans, community or quizzes. "
@@ -227,7 +227,7 @@ B["es"] = dict(
            "los días que has orado aparecen en un calendario. Lleva la World English Bible entera dentro de la app, sin conexión, un widget de versículo para la pantalla de inicio y la de bloqueo, "
            "atajos de Siri y del Centro de control, 8 meditaciones cristianas guiadas, capítulos de la Biblia leídos en voz alta y vídeos cinematográficos cortos de historias bíblicas: Moisés y el Mar Rojo, Jonás, "
            "Daniel en el foso de los leones, las bodas de Caná, la Natividad, y David y Goliat. La app está disponible para " + a(BV, "iPhone") + " y Android y "
-           "está en inglés y español. Su página en esta web está <a href=\"../../apps/bible-videos.html\">aquí</a>.</p>"
+           "está en inglés en iPhone y en inglés y español en Android (el español en iPhone llega pronto). Su página en esta web está <a href=\"../../apps/bible-videos.html\">aquí</a>.</p>"
            "<p>Precios: la Biblia, la oración diaria y los widgets son gratis. Premium desbloquea todos los vídeos y todos los audios, incluida la Daily Word hablada; cuesta 0,29 $ la primera semana y luego 9,99 $ a la semana, "
            "o 29,99 $ al año.</p>"
            "<p>Lo que no hace: tiene un solo texto bíblico (la World English Bible), no deja elegir traducción, y su ficha no menciona planes de lectura, comunidad ni cuestionarios. "
@@ -253,7 +253,7 @@ B["es"] = dict(
          ("¿Hay una app de la Biblia con vídeos cortos?",
           "Sí. Bible Shorts: Watch & Study y Bible Videos: Audio & Prayer muestran historias bíblicas en vídeos cinematográficos cortos. Bible Shorts tiene más contenido y valoraciones; Bible Videos es más nueva, con seis historias y sin valoraciones todavía."),
          ("¿Hay que pagar para leer la Biblia en el móvil?",
-          "No. El texto es gratis en YouVersion, y la World English Bible es gratis dentro de Bible Videos. Se paga por extras como bibliotecas de audio, vídeos, cursos y meditaciones.")],
+          "No. El texto es gratis en YouVersion, y la Biblia entera es gratis dentro de Bible Videos (en Android, también la Reina-Valera 1909 en español). Se paga por extras como bibliotecas de audio, vídeos, cursos y meditaciones.")],
     src_h="Fuentes",
     src_intro="Fichas de la App Store (tienda de EE. UU.) y su servicio de consulta, todo leído el 7 de diciembre de 2026:",
     src_note="Los precios y las valoraciones cambian según el país y el plan, y solo se citan cuando la ficha los dice. Los capítulos se cuentan en la World English Bible. Si algo está desactualizado, <a href=\"mailto:aisagalab@gmail.com\">avísanos</a> y lo corregimos.",
@@ -321,7 +321,7 @@ B["pt"] = dict(
            "os dias em que você orou aparecem num calendário. Ele tem a World English Bible inteira no app, sem precisar de conexão, um widget de versículo para a tela inicial e a de bloqueio, "
            "atalhos da Siri e da Central de Controle, 8 meditações cristãs guiadas, capítulos da Bíblia lidos em voz alta e vídeos cinematográficos curtos de histórias bíblicas: Moisés e o Mar Vermelho, Jonas, "
            "Daniel na cova dos leões, o casamento em Caná, o Natal e Davi e Golias. O app está disponível para " + a(BV, "iPhone") + " e Android e "
-           "está em inglês e espanhol; o português ainda não foi lançado. A página dele neste site fica <a href=\"../apps/bible-videos.html\">aqui</a>.</p>"
+           "está em inglês no iPhone e em inglês e espanhol no Android; o português chega em breve. A página dele neste site fica <a href=\"../apps/bible-videos.html\">aqui</a>.</p>"
            "<p>Preços: a Bíblia, a oração diária e os widgets são grátis. O Premium libera todos os vídeos e todos os áudios, incluindo a Daily Word falada; custa US$ 0,29 na primeira semana e depois US$ 9,99 por semana, "
            "ou US$ 29,99 por ano.</p>"
            "<p>O que ele não faz: tem um só texto bíblico (a World English Bible), não deixa escolher a tradução, e a página dele não menciona planos de leitura, comunidade nem questionários. "
@@ -347,7 +347,7 @@ B["pt"] = dict(
          ("Existe app de Bíblia com vídeos curtos?",
           "Sim. O Bible Shorts: Watch & Study e o Bible Videos: Audio & Prayer mostram histórias bíblicas em vídeos cinematográficos curtos. O Bible Shorts tem mais conteúdo e avaliações; o Bible Videos é mais novo, com seis histórias e sem avaliações ainda."),
          ("Preciso pagar para ler a Bíblia no celular?",
-          "Não. O texto é grátis no YouVersion, e a World English Bible é grátis dentro do Bible Videos. Paga-se por extras como bibliotecas de áudio, vídeos, cursos e meditações.")],
+          "Não. O texto é grátis no YouVersion, e a Bíblia inteira é grátis dentro do Bible Videos (por enquanto em inglês; o português chega em breve). Paga-se por extras como bibliotecas de áudio, vídeos, cursos e meditações.")],
     src_h="Fontes",
     src_intro="Páginas da App Store (loja dos EUA) e o serviço de consulta dela, tudo lido em 7 de dezembro de 2026:",
     src_note="Preços e avaliações mudam conforme o país e o plano, e só são citados quando a página os informa. Os capítulos foram contados na World English Bible. Se algo estiver desatualizado, <a href=\"mailto:aisagalab@gmail.com\">avise-nos</a> e corrigimos a página.",
@@ -386,7 +386,7 @@ H["en"] = dict(
          "<li><strong>Widget:</strong> a verse on your Home Screen and Lock Screen, free.</li>"
          "<li><strong>Also in Premium:</strong> 8 guided Christian meditations, one for each feeling, Bible chapters read aloud, and short cinematic videos of Bible stories.</li>"
          "</ul>"
-         "<p>The app is in English and Spanish. It is new and has no ratings yet, and it is not a substitute for a pastor, a counselor or a doctor. "
+         "<p>The app is in English on iPhone and in English and Spanish on Android (Spanish on iPhone is coming). It is new and has no ratings yet, and it is not a substitute for a pastor, a counselor or a doctor. "
          "Prices: Premium is $0.29 for the first week, then $9.99 a week, or $29.99 a year. If you are just starting to read, see our <a href=\"best-bible-apps-for-beginners.html\">comparison of Bible apps for beginners</a>.</p>"),
     care_h="If you are not safe",
     care="<p>Verses are not treatment. If you are in danger or thinking of harming yourself, contact your local emergency number. In the United States you can call or text 988, the Suicide &amp; Crisis Lifeline.</p>",
@@ -434,7 +434,7 @@ H["es"] = dict(
          "<li><strong>Widget:</strong> un versículo en la pantalla de inicio y en la de bloqueo, gratis.</li>"
          "<li><strong>También en Premium:</strong> 8 meditaciones cristianas guiadas, una para cada sentimiento, capítulos de la Biblia leídos en voz alta y vídeos cinematográficos cortos de historias bíblicas.</li>"
          "</ul>"
-         "<p>La app está en inglés y español. Es nueva, todavía no tiene valoraciones y no sustituye a un pastor, a un psicólogo ni a un médico. "
+         "<p>La app está en inglés en iPhone y en inglés y español en Android (el español en iPhone llega pronto). Es nueva, todavía no tiene valoraciones y no sustituye a un pastor, a un psicólogo ni a un médico. "
          "Precios: Premium cuesta 0,29 $ la primera semana y luego 9,99 $ a la semana, o 29,99 $ al año. Si estás empezando a leer, mira nuestra <a href=\"mejores-apps-biblia-para-principiantes.html\">comparativa de apps de la Biblia para principiantes</a>.</p>"),
     care_h="Si no estás a salvo",
     care="<p>Los versículos no son un tratamiento. Si estás en peligro o piensas en hacerte daño, llama a tu número de emergencias. En España puedes llamar al 024, la línea de atención a la conducta suicida.</p>",
@@ -482,7 +482,7 @@ H["pt"] = dict(
          "<li><strong>Widget:</strong> um versículo na tela inicial e na de bloqueio, grátis.</li>"
          "<li><strong>Também no Premium:</strong> 8 meditações cristãs guiadas, uma para cada sentimento, capítulos da Bíblia lidos em voz alta e vídeos cinematográficos curtos de histórias bíblicas.</li>"
          "</ul>"
-         "<p>O app está em inglês e espanhol; o português ainda não foi lançado. Ele é novo, ainda não tem avaliações e não substitui um pastor, um psicólogo nem um médico. "
+         "<p>O app está em inglês no iPhone e em inglês e espanhol no Android; o português chega em breve. Ele é novo, ainda não tem avaliações e não substitui um pastor, um psicólogo nem um médico. "
          "Preços: o Premium custa US$ 0,29 na primeira semana e depois US$ 9,99 por semana, ou US$ 29,99 por ano. Se você está começando a ler, veja a nossa <a href=\"best-bible-apps-for-beginners.html\">comparação de apps de Bíblia para iniciantes</a>.</p>"),
     care_h="Se você não está seguro",
     care="<p>Versículos não são tratamento. Se você está em perigo ou pensando em se machucar, ligue para o seu número de emergência. No Brasil você pode ligar para o 188, o CVV.</p>",
