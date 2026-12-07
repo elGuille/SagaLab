@@ -74,6 +74,8 @@ PAGE_CT = {
     ("blog/ja/best-apps-all-ai-models-one-place-iphone.html", "1662608035"): "aisagalab-askai-all-models-ja",
     ("photo-vault/es/ocultar-fotos-iphone-sin-album-oculto.html", "1532670722"): "sl-pv-fotos-contrasena-es",
     # Speakboard, 4 dic 2026: la clasificacion de apps de dictado tiene su propia campana (las demas paginas siguen con aisagalab-speakboard).
+    ("blog/dictate-a-text-message-iphone.html", "6834709098"): "saga-message-en",
+    ("blog/es/dictar-mensaje-texto-iphone.html", "6834709098"): "saga-message-es",
     ("blog/best-dictation-apps-iphone.html", "6834709098"): "aisagalab-best-dictation-apps-iphone",
     ("blog/es/mejores-apps-de-dictado-iphone.html", "6834709098"): "aisagalab-best-dictation-apps-iphone-es",
 }

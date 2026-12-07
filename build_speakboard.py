@@ -135,31 +135,31 @@ details p{margin:10px 0 0;color:var(--ink2)}
 
 T = {
  "en": dict(lang="en", path="/speakboard/", skip="Skip to content",
-  title="Speakboard: voice dictation for iPhone and Mac, on your device | Saga Lab",
+  title="Voice to Text Keyboard & Notes for iPhone and Mac | Saga Lab",
   desc="Dictation for iPhone and Mac. Speech recognition runs on your device, your voice is never uploaded, and Pro costs less than the alternatives.",
   plat="Dictation · iPhone and Mac", h1="Speak. It types.",
   lead="Voice dictation for iPhone and Mac that runs on your device. Your voice is never uploaded.",
   mac="Download for Mac", macn="macOS 14+ · Apple silicon", ios="Get it on iPhone",
   how="How it works", steps=[("Press the key or the microphone", "On iPhone, switch to the Speakboard keyboard and tap the microphone. On Mac, hold the dictation key (Fn by default) and release it when you finish."), ("Speak normally", "Speech is recognized on your device."), ("Text appears where you type", "Messages, mail, notes or a browser: it is inserted where your cursor is. The Mac app also drops hesitation sounds such as um and uh.")],
   priv="Your voice stays on your device", privp=("Speech recognition runs locally on your iPhone and your Mac. Audio is never sent to a server.", "Nothing is processed in the cloud. On iPhone, after the one-time download of the speech model, Speakboard dictates without internet, in airplane mode too. We tested it in airplane mode on iPhone on December 4, 2026."), privl="Privacy policy", privu="/privacy.html",
-  price="Pricing", free="Free", freeli=["3,000 words a week on Mac, 1,500 on iPhone", "iPhone sessions of up to 5 minutes", "Last 20 dictations in history"], mo="/ month", yr="/ year",
+  price="Pricing", free="Earlier versions", freeli=["iPhone 1.0.1 and Mac 1.0.0 include a weekly allowance.", "iPhone 1.0.2 requires Pro to dictate. See the version in the App Store."], mo="/ month", yr="/ year",
   pro="Pro Monthly", proa="Pro Annual", proli=["Unlimited words", "iPhone sessions of 20 minutes or until you stop", "Full history", "One account on iPhone and Mac"], annli=["Unlimited words", "iPhone sessions of 20 minutes or until you stop", "Full history", "One account on iPhone and Mac", "3-day free trial"],
-  pn="One Pro account works on iPhone and Mac. On iPhone you subscribe in the app. On Mac you subscribe from the app after signing in.",
+  pn="Prices shown are in US dollars. One Pro account works on iPhone and Mac. On iPhone you subscribe in the app. On Mac you subscribe from the app after signing in.",
   faq="Questions",
   faqs=[("Which languages are supported?", "More than 25, including most European languages plus others such as Japanese, Chinese and Korean. The full list is in the language settings of the app."), ("Is one subscription enough for iPhone and Mac?", "Yes. Pro is tied to one account and works on both devices."), ("Can I cancel anytime?", "Yes. Cancel whenever you want and Pro stays active until the end of the paid period."), ("Is my voice uploaded?", "No. Audio is processed on your device and is not sent anywhere."), ("Does it work without internet?", "On iPhone, after the one-time download of the speech model, Speakboard dictates without internet, in airplane mode too. We tested it in airplane mode on iPhone on December 4, 2026. Sign-in, purchases and the speech model download need a connection.")],
   vs="Speakboard vs Wispr Flow: price and privacy, side by side",
   foot=("Saga Lab", "Privacy", "Terms", "Support"), termsu="/terms.html", supu="/support.html", home="/index.html"),
  "es": dict(lang="es", path="/speakboard/es/", skip="Saltar al contenido",
-  title="Speakboard: dictado por voz para iPhone y Mac, en tu dispositivo | Saga Lab",
+  title="Teclado de voz y notas para iPhone y Mac | Saga Lab",
   desc="Dictado para iPhone y Mac. El reconocimiento de voz se ejecuta en tu dispositivo, tu voz nunca se sube y Pro cuesta menos que las alternativas.",
   plat="Dictado · iPhone y Mac", h1="Habla. Se escribe.",
   lead="Dictado por voz para iPhone y Mac que funciona en tu dispositivo. Tu voz nunca se sube a ningún servidor.",
   mac="Descargar para Mac", macn="macOS 14+ · Apple silicon", ios="Instalar en iPhone",
   how="Cómo funciona", steps=[("Pulsa la tecla o el micrófono", "En iPhone, cambia al teclado Speakboard y toca el micrófono. En Mac, mantén pulsada la tecla de dictado (Fn por defecto) y suéltala al terminar."), ("Habla con normalidad", "La voz se reconoce en tu dispositivo."), ("El texto aparece donde escribes", "Mensajes, correo, notas o el navegador: se inserta donde está el cursor. La app de Mac también quita muletillas como eh y um.")],
   priv="Tu voz no sale de tu dispositivo", privp=("El reconocimiento de voz se ejecuta en local, en tu iPhone y en tu Mac. El audio no se envía a ningún servidor.", "No se procesa nada en la nube. En el iPhone, después de descargar una vez el modelo de voz, Speakboard dicta sin internet, también en modo avión. Lo probamos en modo avión en un iPhone el 4 de diciembre de 2026."), privl="Política de privacidad", privu="/privacy.html",
-  price="Precios", free="Gratis", freeli=["3.000 palabras a la semana en Mac, 1.500 en iPhone", "Sesiones de hasta 5 minutos en iPhone", "Últimos 20 dictados en el historial"], mo="/ mes", yr="/ año",
+  price="Precios", free="Versiones anteriores", freeli=["iPhone 1.0.1 y Mac 1.0.0 incluyen una cuota semanal.", "En iPhone 1.0.2 hace falta Pro para dictar. Consulta la versión en el App Store."], mo="/ mes", yr="/ año",
   pro="Pro mensual", proa="Pro anual", proli=["Palabras ilimitadas", "Sesiones de 20 minutos o hasta que las pares en iPhone", "Historial completo", "Una cuenta en iPhone y Mac"], annli=["Palabras ilimitadas", "Sesiones de 20 minutos o hasta que las pares en iPhone", "Historial completo", "Una cuenta en iPhone y Mac", "3 días de prueba gratis"],
-  pn="Una cuenta Pro funciona en iPhone y Mac. En iPhone te suscribes en la app. En Mac te suscribes desde la app tras iniciar sesión.",
+  pn="El checkout web muestra su moneda. En el App Store español son 6,99 € al mes o 34,99 € al año. Una cuenta Pro funciona en iPhone y Mac. En iPhone te suscribes en la app. En Mac te suscribes desde la app tras iniciar sesión.",
   faq="Preguntas frecuentes",
   faqs=[("¿Qué idiomas admite?", "Más de 25, entre ellos la mayoría de los idiomas europeos y otros como japonés, chino y coreano. La lista completa está en los ajustes de idioma de la app."), ("¿Una suscripción sirve para iPhone y Mac?", "Sí. Pro va ligado a una cuenta y funciona en ambos dispositivos."), ("¿Puedo cancelar cuando quiera?", "Sí. Cancela en cualquier momento y Pro sigue activo hasta el final del periodo pagado."), ("¿Se sube mi voz?", "No. El audio se procesa en tu dispositivo y no se envía a ningún sitio."), ("¿Funciona sin internet?", "En el iPhone, después de descargar una vez el modelo de voz, Speakboard dicta sin internet, también en modo avión. Lo probamos en modo avión en un iPhone el 4 de diciembre de 2026. Iniciar sesión, comprar y descargar el modelo de voz sí necesitan conexión.")],
   vs="Speakboard vs Wispr Flow: precio y privacidad, frente a frente",
@@ -302,7 +302,7 @@ VS = {
 <tbody>
 <tr><th scope="row">Pro, paid yearly</th><td>$29.99 a year</td><td>$143.99 a year ($12 a month)</td></tr>
 <tr><th scope="row">Pro, paid monthly</th><td>$5.99</td><td>$15.00</td></tr>
-<tr><th scope="row">Free plan</th><td>1,500 words a week on iPhone, 3,000 on Mac</td><td>2,000 words a week at full speed on Mac and Windows, then slower up to 5,000. A weekly limit on iPhone and Android, with no number published</td></tr>
+<tr><th scope="row">Free plan</th><td>Weekly allowance in iPhone 1.0.1 and Mac 1.0.0. iPhone 1.0.2 requires Pro.</td><td>2,000 words a week at full speed on Mac and Windows, then slower up to 5,000. A weekly limit on iPhone and Android, with no number published</td></tr>
 <tr><th scope="row">Free trial of Pro</th><td>3 days, on the yearly plan</td><td>14 days</td></tr>
 <tr><th scope="row">Where speech becomes text</th><td>On your iPhone or Mac</td><td>In the cloud</td></tr>
 <tr><th scope="row">Without internet</th><td>On iPhone, yes, in airplane mode too, after the one-time download of the speech model</td><td>No. Its help pages say an internet connection is required</td></tr>
@@ -342,7 +342,7 @@ VS = {
 """,
   faq_h="Questions",
   faqs=[("How much does Wispr Flow cost?", "Wispr Flow Pro costs $15 a month, or $144 a year if you pay yearly ($143.99 in the US App Store). The free plan gives 2,000 words a week at full speed on Mac and Windows, then slows down up to 5,000. Team plans start at $18 per person per month, paid yearly."),
-        ("Is there a cheaper alternative to Wispr Flow?", "Yes. Speakboard costs $29.99 a year or $5.99 a month and works on iPhone and Mac, with a free plan of 1,500 words a week on iPhone and 3,000 on Mac. It does not rewrite your text with AI, and it has no Windows or Android app."),
+        ("Is there a cheaper alternative to Wispr Flow?", "Yes. Speakboard costs $29.99 a year or $5.99 a month and works on iPhone and Mac. The annual subscription offers eligible users a 3-day trial. It does not rewrite your text with AI, and it has no Windows or Android app."),
         ("Does Wispr Flow work offline?", "No. Its help pages say an internet connection is required and that dictation is transcribed in the cloud. On iPhone, after the one-time download of the speech model, Speakboard, by contrast, dictates without internet, in airplane mode too."),
         ("Is Wispr Flow safe to use?", "Wispr Flow uploads your voice to transcribe it in the cloud. It says it is SOC 2 Type 2 compliant, keeps zero data retention agreements with its AI providers and lets you opt out of model training. If you would rather your voice stayed on your device, Speakboard never uploads the audio."),
         ("Does Speakboard work on Windows or Android?", "No. Speakboard is for iPhone and Mac only. If you need Windows or Android, Wispr Flow covers them."),
@@ -351,7 +351,7 @@ VS = {
   src=WISPR_SRC + [("Wispr Flow on the App Store (US)", "https://apps.apple.com/us/app/wispr-flow/id6497229487"),
                    ("Speakboard on the App Store (US)", "https://apps.apple.com/us/app/speech-to-text-speakboard/id6834709098")],
   src_note="Speakboard facts come from our own app: version 1.0 for iPhone and 1.0.0 for Mac.",
-  cta_h="Try Speakboard", cta="Start on the free plan: 1,500 words a week on iPhone and 3,000 on Mac. Pro costs $29.99 a year, with a 3-day free trial."),
+  cta_h="Try Speakboard", cta="Eligible users can try the annual plan free for 3 days, then pay $29.99 a year in the US."),
  "es": dict(lang="es", path="/speakboard/es/alternativa-a-wispr-flow/", home="/speakboard/es/",
   title="Alternativa a Wispr Flow para iPhone y Mac: Speakboard vs Wispr Flow (2026)",
   desc="Speakboard vs Wispr Flow, revisado el 1 de diciembre de 2026: 34,99 € al año frente a 143,99 €, tu voz se reconoce en tu dispositivo y no en la nube, y en qué gana Wispr Flow.",
@@ -372,7 +372,7 @@ VS = {
 <tbody>
 <tr><th scope="row">Pro, pago anual</th><td>34,99 € al año</td><td>143,99 € al año</td></tr>
 <tr><th scope="row">Pro, pago mensual</th><td>6,99 €</td><td>15,00 €</td></tr>
-<tr><th scope="row">Plan gratis</th><td>1.500 palabras a la semana en iPhone y 3.000 en Mac</td><td>2.000 palabras a la semana a velocidad normal en Mac y Windows; después, más lento hasta 5.000. En iPhone y Android hay un límite semanal, sin cifra publicada</td></tr>
+<tr><th scope="row">Plan gratis</th><td>Cuota semanal en iPhone 1.0.1 y Mac 1.0.0. iPhone 1.0.2 requiere Pro.</td><td>2.000 palabras a la semana a velocidad normal en Mac y Windows; después, más lento hasta 5.000. En iPhone y Android hay un límite semanal, sin cifra publicada</td></tr>
 <tr><th scope="row">Prueba gratis de Pro</th><td>3 días, en el plan anual</td><td>14 días</td></tr>
 <tr><th scope="row">Dónde se convierte la voz en texto</th><td>En tu iPhone o tu Mac</td><td>En la nube</td></tr>
 <tr><th scope="row">Sin internet</th><td>En el iPhone, sí, también en modo avión, después de descargar una vez el modelo de voz</td><td>No. Su ayuda dice que necesita conexión a internet</td></tr>
@@ -412,7 +412,7 @@ VS = {
 """,
   faq_h="Preguntas frecuentes",
   faqs=[("¿Cuánto cuesta Wispr Flow?", "Wispr Flow Pro cuesta 15 € al mes o 143,99 € al año en la App Store de España. En su web, 15 $ al mes o 144 $ al año. El plan gratis da 2.000 palabras a la semana a velocidad normal en Mac y Windows y luego va más lento hasta 5.000. Los planes de equipo empiezan en 18 $ por persona y mes, pagando al año."),
-        ("¿Wispr Flow es gratis?", "Tiene un plan gratis con límite semanal: en Mac y Windows, 2.000 palabras a velocidad normal y después más lento hasta un máximo de 5.000. En iPhone y Android también hay límite, pero no publica la cifra. Para dictar sin límite hay que pagar Pro. Speakboard también tiene plan gratis: 1.500 palabras a la semana en iPhone y 3.000 en Mac."),
+        ("¿Wispr Flow es gratis?", "Tiene un plan gratis con límite semanal: en Mac y Windows, 2.000 palabras a velocidad normal y después más lento hasta un máximo de 5.000. En iPhone y Android también hay límite, pero no publica la cifra. Para dictar sin límite hay que pagar Pro. Nuestro plan anual ofrece 3 días de prueba a quienes cumplan las condiciones."),
         ("¿Hay una alternativa más barata a Wispr Flow?", "Sí. Speakboard cuesta 34,99 € al año o 6,99 € al mes en la App Store de España y funciona en iPhone y Mac. No reescribe tu texto con IA y no tiene app para Windows ni Android."),
         ("¿Wispr Flow funciona en español?", "Sí. Wispr Flow admite más de 100 idiomas, español incluido. Speakboard también dicta en español, en iPhone y en Mac."),
         ("¿Wispr Flow funciona sin internet?", "No. Su ayuda dice que necesita conexión a internet y que el dictado se transcribe en la nube. En el iPhone, después de descargar una vez el modelo de voz, Speakboard, en cambio, dicta sin internet, también en modo avión."),
@@ -424,7 +424,7 @@ VS = {
                    ("Wispr Flow en la App Store (EE. UU.)", "https://apps.apple.com/us/app/wispr-flow/id6497229487"),
                    ("Speakboard en la App Store (España)", "https://apps.apple.com/es/app/voz-a-texto-speakboard/id6834709098")],
   src_note="Los datos de Speakboard salen de nuestra propia app: versión 1.0 para iPhone y 1.0.0 para Mac.",
-  cta_h="Prueba Speakboard", cta="Empieza con el plan gratis: 1.500 palabras a la semana en iPhone y 3.000 en Mac. Pro cuesta 34,99 € al año, con 3 días de prueba gratis."),
+  cta_h="Prueba Speakboard", cta="El anual en el App Store español cuesta 34,99 € al año tras los 3 días de prueba para cuentas elegibles."),
 }
 
 
