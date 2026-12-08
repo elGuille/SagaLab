@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Photo Vault: Hide Pics Video</title>
+<meta name="description" content="Hide private photos and videos behind Face ID, with a fake passcode and a hidden icon. iPhone and Android.">
+<meta name="robots" content="noindex">
+<meta name="apple-itunes-app" content="app-id=1532670722">
+<meta name="theme-color" content="#0c0e14">
+<link rel="icon" href="/photovault/icon.png" type="image/png">
+<script src="/umami.js" defer></script>
+<script>
+  // Enlace de la bio de Instagram y TikTok (Growth, 8 dic 2026): iPhone va al App Store y Android a Google Play;
+  // en un ordenador se ve la tarjeta con los dos botones. ?s=ig|tt|... dice de qué red viene:
+  // App Store lo recibe en ct (App Analytics > Campaigns), Google Play en utm_source y Umami en la visita y en el evento bio_redirect.
+  (function () {
+    var s = (new URLSearchParams(location.search).get('s') || 'bio').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 12) || 'bio';
+    var net = { ig: 'instagram', tt: 'tiktok', fb: 'facebook', yt: 'youtube', x: 'x' }[s] || s;
+    var ios = 'https://apps.apple.com/app/apple-store/id1532670722?pt=118348020&ct=pv-bio-' + s + '&mt=8';
+    var android = 'https://play.google.com/store/apps/details?id=com.sagalabs.photovault&referrer=' +
+      encodeURIComponent('utm_source=' + net + '&utm_medium=bio&utm_campaign=pv-bio');
+    window.PV_LINKS = { ios: ios, android: android };
+    var ua = navigator.userAgent, to = null, store = null;
+    if (/android/i.test(ua)) { to = android; store = 'google_play'; }
+    else if (/iphone|ipad|ipod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) { to = ios; store = 'app_store'; }
+    if (!to) return;
+    document.documentElement.className = 'go';
+    var done = false;
+    function go() { if (!done) { done = true; location.replace(to); } }
+    var t0 = Date.now();
+    (function wait() {
+      if (window.umami && umami.track) {
+        try { Promise.resolve(umami.track('bio_redirect', { s: s, store: store, app: 'photovault' })).then(go, go); } catch (e) { go(); }
+        setTimeout(go, 700);
+      } else if (Date.now() - t0 > 1200) go();
+      else setTimeout(wait, 60);
+    })();
+  })();
+</script>
+<style>
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; background: #0c0e14; color: #eef0f6; font: 17px/1.45 -apple-system, system-ui, sans-serif; text-align: center; }
+  main { padding: 24px 16px; max-width: 360px; }
+  img { width: 96px; height: 96px; border-radius: 22px; }
+  h1 { font-size: 24px; margin: 16px 0 6px; }
+  p { color: #aeb3c2; margin: 0 0 6px; }
+  a.btn { display: inline-block; margin-top: 14px; padding: 13px 26px; border-radius: 999px; background: #1aa7ff; color: #fff; text-decoration: none; font-weight: 600; min-width: 220px; }
+  html.go .btns { opacity: .6; }
+</style>
+</head>
+<body>
+<main>
+  <img src="/photovault/icon.png" alt="">
+  <h1>Photo Vault</h1>
+  <p>Hide private photos and videos behind Face ID. Fake passcode, hidden icon.</p>
+  <div class="btns">
+    <a class="btn" id="ios" href="https://apps.apple.com/app/apple-store/id1532670722?pt=118348020&amp;ct=pv-bio&amp;mt=8">Get it on the App Store</a><br>
+    <a class="btn" id="android" href="https://play.google.com/store/apps/details?id=com.sagalabs.photovault">Get it on Google Play</a>
+  </div>
+</main>
+<script>
+  if (window.PV_LINKS) { document.getElementById('ios').href = PV_LINKS.ios; document.getElementById('android').href = PV_LINKS.android; }
+</script>
+</body>
+</html>
