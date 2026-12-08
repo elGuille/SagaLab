@@ -32,6 +32,8 @@ GROUPS = {
             "blog/hide-photos-iphone-without-icloud.html",
             "blog/best-photo-vault-apps-iphone.html",
             "blog/best-photo-vault-apps-album-password-iphone.html",
+            "blog/best-private-camera-apps-iphone-photo-vault.html",
+            "blog/best-free-photo-vault-apps-iphone.html",
         ], [
             (RL + "best-apps-to-hide-photos-iphone/", "Best apps to hide photos on iPhone in 2026 (Reviewland)"),
             (RL + "private-photo-vault-alternatives-iphone/", "Private Photo Vault alternatives for iPhone in 2026 (Reviewland)"),
@@ -190,7 +192,7 @@ GROUPS = {
         "es": (["blog/es/mejores-apps-ver-videos-carplay.html", "blog/es/mejores-apps-widgets-carplay.html"], []),
     },
     "Bible Videos": {
-        "en": (["blog/best-bible-apps-for-beginners.html", "blog/bible-verses-about-hope.html", "blog/best-bible-stories-apps-adults.html"], []),
+        "en": (["blog/best-bible-apps-for-beginners.html", "blog/bible-verses-about-hope.html", "blog/best-bible-stories-apps-adults.html", "blog/best-audio-bible-apps-iphone.html", "blog/best-daily-devotional-apps-iphone.html", "blog/best-apps-to-share-bible-verses-as-images-iphone.html"], []),
         "es": (["blog/es/mejores-apps-biblia-para-principiantes.html", "blog/es/versiculos-de-esperanza-biblia.html", "blog/es/mejores-apps-historias-biblia-adultos.html"], []),
         "pt": (["blog/pt/melhores-apps-biblia-para-iniciantes.html", "blog/pt/versiculos-de-esperanca-biblia.html"], []),
     },
