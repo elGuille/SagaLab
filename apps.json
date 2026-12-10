@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-07",
+  "updated": "2026-12-10",
   "urlNote": "{origin} se sustituye por el id de la app que muestra la lista",
   "apps": [
     {
@@ -310,6 +310,17 @@
       "url": "https://apps.apple.com/app/id6834709098?pt=118348020&ct=moreby-{origin}",
       "title_es": "Teclado de voz y notas",
       "subtitle_es": "Teclado para dictar en iPhone"
+    },
+    {
+      "id": "biblevideo",
+      "bundleId": "com.sagalabs.biblevideo",
+      "appStoreId": "6833978906",
+      "title": "Bible Videos: Audio & Prayer",
+      "subtitle": "Bible stories as short films",
+      "iconUrl": "https://aisagalab.com/bible/icon.png",
+      "url": "https://apps.apple.com/app/id6833978906?pt=118348020&ct=moreby-{origin}",
+      "title_es": "Videos de la Biblia: audio y oración",
+      "subtitle_es": "Historias bíblicas en cortos"
     }
   ]
 }

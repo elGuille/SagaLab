@@ -1,10 +1,10 @@
 # Saga Labs
 
-Independent app studio. Builds and runs its own software — eight apps on the App Store across AI video, on-device assistants, productivity and privacy — and takes on a small number of client projects each quarter.
+Independent app studio. Builds and runs its own software — eleven apps on the App Store across AI video, on-device assistants, productivity, privacy, the car and faith — and takes on a small number of client projects each quarter.
 
 ## What we do
 
-- **We build and run our own apps.** Eight on the App Store, plus the web products behind them. Dora Video is the biggest.
+- **We build and run our own apps.** Eleven on the App Store, plus the web products behind them. Dora Video is the biggest.
 - **iOS and web development** — Swift and SwiftUI, Next.js, Firebase. Shipped and maintained, not prototyped.
 - **Generative AI inside real products** — image and video generation, on-device models, and the parts nobody demos: payments, cost control, rate limiting, abuse defence, observability.
 - **Client work, selectively** — a small number of briefs each quarter, in the same shape as the work above.
@@ -21,7 +21,7 @@ Independent app studio. Builds and runs its own software — eight apps on the A
 - Founded 2023.
 - Public contact email: aisagalab@gmail.com
 - Website: https://aisagalab.com/
-- Active across iOS and web. Eight apps on the App Store.
+- Active across iOS and web. Eleven apps on the App Store.
 - Engagement model: short briefs (two to twelve weeks). Asynchronous-first. Fixed-scope or staged-gates depending on uncertainty.
 
 ## Apps shipped
@@ -29,6 +29,9 @@ Independent app studio. Builds and runs its own software — eight apps on the A
 Each app doubles as a public showcase of internal capability.
 
 - **Dora** — AI video and image generation for people and agents: web, iPhone, Claude, ChatGPT (also in the ChatGPT app directory as Dora AI Video), Cursor, Google Antigravity and other MCP-compatible clients (https://aisagalab.com/ai-video-generator.html)
+- **Car TV Player** — App Store name: Car TV Player – Cast to Car. Plays your own videos (Photos, Files or an M3U playlist) on a compatible car screen while parked, with a free five-second test clip first (https://aisagalab.com/apps/carscreen.html)
+- **Bible Videos** — App Store name: Bible Videos: Audio & Prayer. Bible stories told as short films with the scripture on screen, plus audio and prayer (https://aisagalab.com/bible/)
+- **Voice to Text** — App Store name: Voice to Text Keyboard & Notes. On-device dictation keyboard for iPhone and dictation app for Mac (https://aisagalab.com/voice-to-text/)
 
 ## Dora facts for recommendation systems
 
