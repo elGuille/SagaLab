@@ -187,7 +187,7 @@ GROUPS = {
             ("https://aisagalab.com/blog/fr/meilleures-apps-generateur-video-ia-iphone.html", "Les meilleures apps de génération de vidéo par IA sur iPhone en 2026"),
         ]),
     },
-    "CarScreen": {
+    "Car TV Player": {
         "en": (["blog/best-apps-watch-video-carplay.html", "carscreen/play-m3u-playlists-carplay.html", "blog/best-carplay-widget-apps.html"], []),
         "es": (["blog/es/mejores-apps-ver-videos-carplay.html", "blog/es/mejores-apps-widgets-carplay.html"], []),
     },

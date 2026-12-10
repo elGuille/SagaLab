@@ -72,7 +72,7 @@ APPS = [
      [1, 2, 3],
      ["Ask AI anything.", "Answers, step by step.", "Homework made easy.", "Create with AI."],
      [("Brainy in detail", "../brainy.html")]),
-    ("carscreen", "carscreen", "CarScreen", "Parked video · iPhone",
+    ("carscreen", "carscreen", "Car TV Player", "Parked video · iPhone",
      "Watch your videos on your car screen.",
      "Park the car and test the screen with a free five-second clip. On compatible displays, play your videos from Photos, Files or an M3U playlist.",
      "linear-gradient(150deg,#393c43 0%,#1a1c21 60%,#090a0c 100%)",

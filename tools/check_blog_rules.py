@@ -139,7 +139,7 @@ def load_apps():
         # Nombres distintivos del id (se descartan los que son palabras comunes: drop).
         if a.get("id") not in ("drop", "photovault", "fastai"):
             names.add(a["id"].capitalize() if a["id"] != "3tasks" else "3 Tasks")
-    names |= {"Dora", "Pinku", "Brainy", "Crypton", "CarScreen", "3 Tasks"}
+    names |= {"Dora", "Pinku", "Brainy", "Crypton", "CarScreen", "Car TV Player", "Car TV", "3 Tasks"}
     return names, {i for i in ids if i}
 
 
