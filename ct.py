@@ -80,6 +80,8 @@ PAGE_CT = {
     ("blog/es/dictar-mensaje-texto-iphone.html", "6834709098"): "saga-message-es",
     ("blog/best-dictation-apps-iphone.html", "6834709098"): "aisagalab-best-dictation-apps-iphone",
     ("blog/es/mejores-apps-de-dictado-iphone.html", "6834709098"): "aisagalab-best-dictation-apps-iphone-es",
+    # Voice to Text, 11 dic 2026: el ranking de diarios de voz tiene su propia campana.
+    ("blog/best-voice-journal-apps-iphone.html", "6834709098"): "aisagalab-voice-journal-apps",
 }
 
 
