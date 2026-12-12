@@ -150,6 +150,9 @@ if __name__ == "__main__":
     import posts_dec11
     for path, size in posts_dec11.build(render):
         print("%-42s %6d bytes" % (path, size))
+    import posts_dec12
+    for path, size in posts_dec12.build(render):
+        print("%-42s %6d bytes" % (path, size))
     import guides
     for path, size in guides.build(render):
         print("%-42s %6d bytes" % (path, size))

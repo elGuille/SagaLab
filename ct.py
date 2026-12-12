@@ -82,6 +82,8 @@ PAGE_CT = {
     ("blog/es/mejores-apps-de-dictado-iphone.html", "6834709098"): "aisagalab-best-dictation-apps-iphone-es",
     # Voice to Text, 11 dic 2026: el ranking de diarios de voz tiene su propia campana.
     ("blog/best-voice-journal-apps-iphone.html", "6834709098"): "aisagalab-voice-journal-apps",
+    # Voice to Text, 12 dic 2026: el ranking de teclados de voz tiene su propia campana.
+    ("blog/best-voice-keyboard-apps-iphone.html", "6834709098"): "aisagalab-voice-keyboard-apps",
 }
 
 
