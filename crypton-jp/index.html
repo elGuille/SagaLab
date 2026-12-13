@@ -2,17 +2,16 @@
 <html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>クリプトン｜使い方とプライバシー</title>
 <style>
 :root{color-scheme:light;background:#f7f4e9;color:#172c27;font-family:system-ui,sans-serif}main{max-width:42rem;margin:auto;padding:3rem 1.4rem 5rem}h1,h2{font-family:"Hiragino Mincho ProN",serif}h1{font-size:3rem;margin:.25em 0}h2{margin-top:2em}p,li{line-height:1.85}a{color:#006047;text-underline-offset:3px}header{border-bottom:1px solid #b9c6bb;padding-bottom:1rem}nav{display:flex;gap:1.4rem;flex-wrap:wrap}footer{margin-top:3rem;font-size:.9rem}
-</style><main><header><h1>クリプトン</h1><p>ビットコインとイーサリアムを日本円で試算する、オフラインの計算機。</p><nav><a href="#guide">使い方</a><a href="#support">サポート</a><a href="#privacy">プライバシー</a></nav></header>
-<section id="guide"><h2>クリプトン 2.0 の使い方</h2>
-<p>ビットコイン（BTC）またはイーサリアム（ETH）を選び、価格を手入力します。「入力例」は架空の数値です。実際の相場は取得しません。</p>
-<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:2%"><img width="100%" src="buy.jpg" alt="1万円で購入できるBTCの試算"><img width="100%" src="sell.jpg" alt="ETHの売却手取り額の比較"><img width="100%" src="profit.jpg" alt="BTCの損益シミュレーション"></div>
-<ul><li>購入・売却ではプランAとBの単価と手数料率を入力します。購入時は手数料込みの予算、売却時は売りたい数量を指定してください。</li>
-<li>損益では購入と売却にかかる手数料を考慮した損益と損益分岐点を確認できます。</li>
-<li>平均単価では、保有分と追加購入分の金額の合計を合計数量で割ります。手数料は含みません。</li>
-<li>「試算を保存」で条件を残し、時計のアイコンから呼び出せます。削除するには履歴の行を左にスワイプします。</li></ul>
-<p>計算結果は概算です。税金や約定時の価格変動は含みません。取引口座への接続、売買、送金はできません。</p></section>
+</style><main><header><h1>クリプトン</h1><p>日本円で暗号資産の値動きをチェック。</p><nav><a href="#guide">使い方</a><a href="#support">サポート</a><a href="#privacy">プライバシー</a></nav></header>
+<section id="guide"><h2>クリプトン 2.0 について</h2>
+<p>日本向けの次期バージョンを準備中です。以下は開発中の機能のご案内です。</p>
+<ul><li>「相場」で日本円の参考価格、24時間の変動率、チャートを確認できます。</li>
+<li>「銘柄一覧」では検索や並べ替えができます。星を押すとお気に入りに追加され、もう一度押すと解除されます。</li>
+<li>銘柄を選び、「円で試算」で日本円から数量を計算したり、「通知を作成」で目標価格を設定したりできます。通知は起動中とiOSがバックグラウンド更新を許可したときに確認します。</li></ul>
+<p>参考価格は実際の売買価格とは異なります。売買や送金はできません。<a href="https://www.coingecko.com/en/api">Data provided by CoinGecko</a></p></section>
 <section id="support"><h2>お問い合わせ</h2><p>不具合のご連絡には、お使いの機種、iOSのバージョン、問題が起きた画面をお知らせください。ウォレットの秘密鍵や取引所の認証情報を送る必要はありません。</p><p><a href="mailto:sagalabs@proton.me?subject=クリプトンのお問い合わせ">サポートにメールする</a></p></section>
 <section id="privacy"><h2>プライバシーポリシー</h2>
-<p>クリプトン 2.0 はアカウント登録不要で、計算は端末内で行います。保存した試算はお使いの端末に保存されます。Saga Ltd. はアプリから入力内容や計算結果を収集しません。広告、行動分析SDK、トラッキング機能はありません。</p>
-<p>履歴はアプリ内で個別に削除できます。アプリを削除すると端末のアプリ内データも削除されます。サポートやプライバシーポリシーのリンクを開くと外部サイトに接続します。メールでお問い合わせいただいた場合は、返信先とお問い合わせ内容を対応のために利用します。</p></section>
+<p>クリプトン 2.0 ではアカウント登録は不要です。お気に入り、価格通知の条件、直近の参考価格は端末内に保存されます。通知条件は「価格通知」の一覧で削除できます。広告、行動分析SDK、トラッキング機能はありません。</p>
+<p>価格とチャートを取得するため、端末からCoinGeckoのAPIに接続します。接続先には通信に必要なIPアドレスや取得対象の銘柄、通貨、期間などが伝わります。試算の入力金額や通知の目標価格は送信しません。<a href="https://www.coingecko.com/en/privacy">CoinGeckoのプライバシーポリシー</a></p>
+<p>外部リンクを開くと各サイトに接続します。メールでお問い合わせいただいた場合は、返信先とお問い合わせ内容を対応のために利用します。</p></section>
 <footer>Saga Ltd. ｜ 2026年12月13日</footer></main></html>
