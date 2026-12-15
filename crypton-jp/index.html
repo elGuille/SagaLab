@@ -2,17 +2,25 @@
 <html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>クリプトン｜使い方とプライバシー</title>
 <style>
 :root{color-scheme:light;background:#f7f4e9;color:#172c27;font-family:system-ui,sans-serif}main{max-width:42rem;margin:auto;padding:3rem 1.4rem 5rem}h1,h2{font-family:"Hiragino Mincho ProN",serif}h1{font-size:3rem;margin:.25em 0}h2{margin-top:2em}p,li{line-height:1.85}a{color:#006047;text-underline-offset:3px}header{border-bottom:1px solid #b9c6bb;padding-bottom:1rem}nav{display:flex;gap:1.4rem;flex-wrap:wrap}footer{margin-top:3rem;font-size:.9rem}
-</style><main><header><h1>クリプトン</h1><p>日本円で暗号資産の値動きをチェック。</p><nav><a href="#guide">使い方</a><a href="#support">サポート</a><a href="#privacy">プライバシー</a></nav></header>
-<section id="guide"><h2>クリプトン 2.0 について</h2>
-<p>日本向けの次期バージョンを準備中です。以下は開発中の機能のご案内です。</p>
+</style><main><header><h1>クリプトン</h1><p>日本円で暗号資産の値動きをチェック。</p><nav><a href="#guide">使い方</a><a href="#plan">月額プラン</a><a href="#support">サポート</a><a href="#privacy">プライバシー</a></nav></header>
+<section id="guide"><h2>日本円で相場をチェック</h2>
+<p>バージョン2.0は無料でご利用いただけます。2.0.1では月額プランへの登録が必要です。</p>
 <ul><li>銘柄一覧で日本円の参考価格と24時間の変動率を確認できます。銘柄をタップするとチャートが開きます。</li>
-<li>銘柄の検索や並べ替えができます。星を押すとお気に入りに追加され、もう一度押すと解除されます。</li>
+<li>銘柄の検索や並べ替えができます。お気に入りの追加・解除は、2.0では星をタップ、2.0.1では銘柄を長押しするか詳細画面のブックマークをタップします。</li>
 <li>銘柄を選び、「円で試算」で日本円から数量を計算したり、「通知を作成」で目標価格を設定したりできます。通知は起動中とiOSがバックグラウンド更新を許可したときに確認します。</li></ul>
-<p>参考価格は実際の売買価格とは異なります。売買や送金はできません。<a href="https://www.coingecko.com/en/api">Data provided by CoinGecko</a></p></section>
+<p>参考価格は実際の売買価格とは異なります。売買や送金はできません。<a href="https://www.coingecko.com/en/api">価格データ提供元：CoinGecko</a></p></section>
+<section><h2>前回からの値動きを再生する（2.0.1）</h2>
+<p>一覧の「24時間」をタップすると、前回の参考価格からの変動率に切り替わります。銘柄を開き、「前回から」をタップすると、その後の値動きを約4秒で再生できます。</p>
+<p>前回の参考価格がない場合や、途中のデータが足りない場合は再生できません。時間をおいてからもう一度アプリを開き、前回の時刻を含む期間を選んでください。登録画面のデモには過去のデータを使用しています。</p></section>
+<section id="plan"><h2>月額プラン（2.0.1）</h2>
+<p>月額300円で全機能をご利用いただけます。対象の方は最初の3日間が無料です。Appleの購入画面で登録を確定すると無料期間が始まります。アプリを開くだけでは登録されません。</p>
+<p>無料期間終了後は月額300円で自動更新されます。更新を希望しない場合は、無料期間または契約期間の終了の24時間前までに<a href="https://apps.apple.com/account/subscriptions">Appleのサブスクリプション設定</a>で解約してください。</p>
+<p>登録済みの方は、購入時と同じApple Accountでサインインし、登録画面の「購入を復元」をタップしてください。<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">利用規約（Apple標準使用許諾契約）</a></p></section>
 <section id="support"><h2>お問い合わせ</h2><p>不具合のご連絡には、お使いの機種、iOSのバージョン、問題が起きた画面をお知らせください。ウォレットの秘密鍵や取引所の認証情報を送る必要はありません。</p><p><a href="mailto:sagalabs@proton.me?subject=クリプトンのお問い合わせ">サポートにメールする</a></p></section>
 <section id="privacy"><h2>プライバシーポリシー</h2>
-<p>クリプトン 2.0 ではアカウント登録は不要です。お気に入り、価格通知の条件、直近の参考価格は端末内に保存されます。通知条件は「価格通知」の一覧で削除できます。広告、行動分析SDK、トラッキング機能はありません。</p>
+<p>クリプトン専用のアカウント登録は不要です。お気に入り、価格通知の条件、前回と直近の参考価格や取得時刻は端末内に保存されます。通知条件は「価格通知」の一覧で削除できます。広告、行動分析SDK、トラッキング機能はありません。</p>
+<p>2.0.1の月額プランでは、Appleが決済を処理し、アプリはStoreKitを通じて利用資格を確認します。開発元がクレジットカード番号を取得することはありません。</p>
 <p>価格一覧はGitHub Pagesからまとめて取得し、端末内に保存します。GitHubはセキュリティのためにIPアドレスを記録します。<a href="https://docs.github.com/ja/site-policy/privacy-policies/github-general-privacy-statement">GitHubのプライバシーに関する声明</a></p>
 <p>チャートを表示するときや、一覧の価格が古い場合、取得できない場合などは、端末からCoinGeckoのAPIに接続します。CoinGeckoには通信に必要なIPアドレスや取得対象の銘柄、通貨、期間などが伝わります。試算の入力金額や通知の目標価格は送信しません。<a href="https://www.coingecko.com/en/privacy">CoinGeckoのプライバシーポリシー</a></p>
 <p>外部リンクを開くと各サイトに接続します。メールでお問い合わせいただいた場合は、返信先とお問い合わせ内容を対応のために利用します。</p></section>
-<footer>Saga Ltd. ｜ 2026年12月13日</footer></main></html>
+<footer>Saga Ltd. ｜ 2026年12月15日</footer></main></html>
