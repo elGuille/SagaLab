@@ -88,6 +88,8 @@ PAGE_CT = {
     ("blog/best-voice-to-text-notes-apps-iphone.html", "6834709098"): "aisagalab-voice-to-text-notes",
     # Voice to Text, 14 dic 2026: el ranking de dictado sin conexion tiene su propia campana.
     ("blog/best-offline-dictation-apps-iphone.html", "6834709098"): "aisagalab-offline-dictation",
+    # Bible Videos, 15 dic 2026: el ranking de oracion diaria tiene su propia campana.
+    ("blog/best-daily-bible-prayer-apps-iphone.html", "6833978906"): "aisagalab-daily-bible-prayer",
 }
 
 
