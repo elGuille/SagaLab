@@ -90,6 +90,8 @@ PAGE_CT = {
     ("blog/best-offline-dictation-apps-iphone.html", "6834709098"): "aisagalab-offline-dictation",
     # Bible Videos, 15 dic 2026: el ranking de oracion diaria tiene su propia campana.
     ("blog/best-daily-bible-prayer-apps-iphone.html", "6833978906"): "aisagalab-daily-bible-prayer",
+    # Bible Videos, 16 dic 2026: el ranking de podcasts biblicos tiene su propia campana.
+    ("blog/best-bible-podcast-apps-iphone.html", "6833978906"): "aisagalab-bible-podcast",
 }
 
 
