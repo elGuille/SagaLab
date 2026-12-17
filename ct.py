@@ -92,6 +92,8 @@ PAGE_CT = {
     ("blog/best-daily-bible-prayer-apps-iphone.html", "6833978906"): "aisagalab-daily-bible-prayer",
     # Bible Videos, 16 dic 2026: el ranking de podcasts biblicos tiene su propia campana.
     ("blog/best-bible-podcast-apps-iphone.html", "6833978906"): "aisagalab-bible-podcast",
+    # Bible Videos, 17 dic 2026: el ranking de pantalla de bloqueo tiene su propia campana.
+    ("blog/best-bible-lock-screen-apps-iphone.html", "6833978906"): "aisagalab-bible-lock-screen",
 }
 
 
