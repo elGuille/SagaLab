@@ -98,6 +98,12 @@ PAGE_CT = {
     ("blog/best-photo-locker-apps-iphone.html", "1532670722"): "aisagalab-photo-locker",
 }
 
+# Guia iPhone Duo, 18 dic 2026: una campana propia para la pagina (en y sus traducciones).
+for _p, _l in (("blog/best-apps-iphone-duo.html", ""), ("blog/es/mejores-apps-iphone-duo.html", "-es"), ("blog/de/beste-apps-iphone-duo.html", "-de"),
+               ("blog/fr/meilleures-apps-iphone-duo.html", "-fr"), ("blog/pt/melhores-apps-iphone-duo.html", "-pt"), ("blog/ja/iphone-duo-osusume-apps.html", "-ja")):
+    for _a in ("6754180384", "1532670722", "6754878073", "1462269642", "1553693943", "1143691286"):
+        PAGE_CT[(_p, _a)] = "aisagalab-iphone-duo-apps" + _l
+
 
 def link_ct(app_id, path, site="aisagalab"):
     return PAGE_CT.get((path.replace("\\", "/"), app_id)) or site_ct(app_id, site)

@@ -311,3 +311,4 @@ For project enquiries, include problem, surface (iOS / web / MCP / backend), tim
 - [How to dictate a text message on iPhone](https://aisagalab.com/blog/dictate-a-text-message-iphone.html): Send words your recipient can skim. Try the same message by voice and by hand, including the time it takes to fix mistakes.
 
 - [Cómo dictar un mensaje de texto en el iPhone](https://aisagalab.com/blog/es/dictar-mensaje-texto-iphone.html): Habla tú y que la otra persona pueda leerte. Compara el tiempo que tardas en dictar y escribir el mismo mensaje, incluidas las correcciones.
+- Best apps for iPhone Duo in 2026, by category (Netflix, Prime Video, Edits, Dora, Halide Mark III, Pico Cam, Photo Vault, Detail, Pinku, Fantastical, Outlook, Things 3, 3 Tasks, Drop; what each does on the closed and open Duo; checked 18 December 2026): https://aisagalab.com/blog/best-apps-iphone-duo.html
