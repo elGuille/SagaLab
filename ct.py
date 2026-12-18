@@ -94,6 +94,8 @@ PAGE_CT = {
     ("blog/best-bible-podcast-apps-iphone.html", "6833978906"): "aisagalab-bible-podcast",
     # Bible Videos, 17 dic 2026: el ranking de pantalla de bloqueo tiene su propia campana.
     ("blog/best-bible-lock-screen-apps-iphone.html", "6833978906"): "aisagalab-bible-lock-screen",
+    # Photo Vault, 18 dic 2026: el ranking de photo locker tiene su propia campana.
+    ("blog/best-photo-locker-apps-iphone.html", "1532670722"): "aisagalab-photo-locker",
 }
 
 
