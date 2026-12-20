@@ -33,6 +33,7 @@ tools/              check_blog_rules.py
 - Enlaces a la App Store con `ct=` distinto por página (`ct.py`, máximo 40 caracteres).
 - Artículos nuevos: fuente en un `posts_<fecha>.py` o `guides_<fecha>.py`, salida en `blog/`; traducciones en `i18n/<lang>/<slug>.json`.
 - Jekyll ignora carpetas con punto; `_config.yml` incluye `.well-known`.
+- Antes de editar, `git fetch` y comparar HEAD con origin/main: otras sesiones y personas publican directamente en main y un clon viejo rechaza el push (24 nov 2026, el clon iba ~150 commits por detrás; Mac 2).
 - Verificaciones de buscadores (`BingSiteAuth.xml`, `google*.html`, `*.txt` de hash) en la raíz.
 
 ## No tocar
