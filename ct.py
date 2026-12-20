@@ -98,6 +98,8 @@ PAGE_CT = {
     ("blog/best-photo-locker-apps-iphone.html", "1532670722"): "aisagalab-photo-locker",
     # Drop, 19 dic 2026: el ranking de apps de respiracion tiene su propia campana.
     ("blog/best-breathing-exercise-apps-iphone.html", "1462269642"): "aisagalab-breathing-apps",
+    # Bible Videos, 20 dic 2026: el ranking de apps de la World English Bible tiene su propia campana.
+    ("blog/best-world-english-bible-apps-iphone.html", "6833978906"): "aisagalab-web-bible",
 }
 
 # Guia iPhone Duo, 18 dic 2026: una campana propia para la pagina (en y sus traducciones).
