@@ -102,6 +102,8 @@ PAGE_CT = {
     ("blog/best-world-english-bible-apps-iphone.html", "6833978906"): "aisagalab-web-bible",
     # Bible Videos, 21 dic 2026: el ranking de apps de animacion biblica tiene su propia campana.
     ("blog/best-bible-animation-apps-iphone.html", "6833978906"): "aisagalab-bible-animation",
+    # Drop, 22 dic 2026: el ranking de apps de sonidos de la naturaleza tiene su propia campana.
+    ("blog/best-nature-sounds-apps-iphone.html", "1462269642"): "aisagalab-nature-sounds",
 }
 
 # Guia iPhone Duo, 18 dic 2026: una campana propia para la pagina (en y sus traducciones).
