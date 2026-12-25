@@ -106,6 +106,8 @@ PAGE_CT = {
     ("blog/best-nature-sounds-apps-iphone.html", "1462269642"): "aisagalab-nature-sounds",
     # Drop, 23 dic 2026: el ranking de apps de sonidos del oceano tiene su propia campana.
     ("blog/best-ocean-sounds-apps-iphone.html", "1462269642"): "aisagalab-ocean-sounds",
+    # Photo Vault, 25 dic 2026: el ranking de apps de carpeta secreta tiene su propia campana.
+    ("blog/best-secret-folder-apps-iphone.html", "1532670722"): "aisagalab-secret-folder",
 }
 
 # Guia iPhone Duo, 18 dic 2026: una campana propia para la pagina (en y sus traducciones).
