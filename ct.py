@@ -108,6 +108,8 @@ PAGE_CT = {
     ("blog/best-ocean-sounds-apps-iphone.html", "1462269642"): "aisagalab-ocean-sounds",
     # Photo Vault, 25 dic 2026: el ranking de apps de carpeta secreta tiene su propia campana.
     ("blog/best-secret-folder-apps-iphone.html", "1532670722"): "aisagalab-secret-folder",
+    # Bible Videos, 26 dic 2026: el ranking de apps de videos de Jesus tiene su propia campana.
+    ("blog/best-jesus-video-apps-iphone.html", "6833978906"): "aisagalab-jesus-video",
 }
 
 # Guia iPhone Duo, 18 dic 2026: una campana propia para la pagina (en y sus traducciones).
