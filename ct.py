@@ -114,6 +114,8 @@ PAGE_CT = {
     ("blog/best-private-photos-apps-iphone.html", "1532670722"): "aisagalab-private-photos",
     # Drop, 28 dic 2026: el ranking de apps de singing bowl tiene su propia campana.
     ("blog/best-singing-bowl-apps-iphone.html", "1462269642"): "aisagalab-singing-bowls",
+    # Bible Videos, 29 dic 2026: el ranking de apps de Bible Shorts tiene su propia campana.
+    ("blog/best-bible-shorts-apps-iphone.html", "6833978906"): "aisagalab-bible-shorts",
 }
 
 # Guia iPhone Duo, 18 dic 2026: una campana propia para la pagina (en y sus traducciones).
