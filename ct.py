@@ -116,6 +116,8 @@ PAGE_CT = {
     ("blog/best-singing-bowl-apps-iphone.html", "1462269642"): "aisagalab-singing-bowls",
     # Bible Videos, 29 dic 2026: el ranking de apps de Bible Shorts tiene su propia campana.
     ("blog/best-bible-shorts-apps-iphone.html", "6833978906"): "aisagalab-bible-shorts",
+    # Drop, 30 dic 2026: el ranking de apps de focus sounds tiene su propia campana.
+    ("blog/best-focus-sounds-apps-iphone.html", "1462269642"): "aisagalab-focus-sounds",
 }
 
 # Guia iPhone Duo, 18 dic 2026: una campana propia para la pagina (en y sus traducciones).
