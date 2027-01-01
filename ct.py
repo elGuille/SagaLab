@@ -120,6 +120,8 @@ PAGE_CT = {
     ("blog/best-focus-sounds-apps-iphone.html", "1462269642"): "aisagalab-focus-sounds",
     # Bible Videos, 31 dic 2026: el ranking de apps de Biblia para dormir tiene su propia campana.
     ("blog/best-bible-sleep-apps-iphone.html", "6833978906"): "aisagalab-bible-sleep",
+    # Bible Videos, 1 ene 2027: el ranking de apps de recordatorio de oracion tiene su propia campana.
+    ("blog/best-prayer-reminder-apps-iphone.html", "6833978906"): "aisagalab-prayer-reminder",
 }
 
 # Guia iPhone Duo, 18 dic 2026: una campana propia para la pagina (en y sus traducciones).
